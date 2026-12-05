@@ -127,6 +127,11 @@
 - 2023: Malabar civet nocturnal (key) · orangutan uses tools. 2022: gucchi morel, not cultivated · golden mahseer fish. 2020: Ceylon frogmouth, coppersmith barbet, grey-chinned minivet, white-throated redstart birds. 2019: Himalayan nettle fibre. 2016: Kharai camel swims, grazes mangroves · Musa indandamanensis (Andamans) · red sanders Seshachalam dry deciduous · Maharashtra state butterfly Blue Mormon. 2013: sea cow, sea lion mammals; seahorse fish. 2012: sea buckthorn (Ladakh) · oryx hot desert, chiru cold steppe (shahtoosh).
 - Older: panda with bears (2009) · langur not an ape (2008) · chameleon looks two ways; Spirogyra freshwater (2003).
 
+## 9a. Master in another form
+- **Current affairs, not reading (Step 8 species).** About half of the species-identification PYQs are news-led. Verified cases: Amur falcons satellite-tagged in Manipur in Nov 2025 → asked in Prelims 2026; Madhav tiger reserve (Mar 2025) → 2026. The rest are evergreen natural history with no news hook (plant habits 2025, Fabaceae 2024, orangutan tools 2023), and occasionally UPSC asks before the news (chewing gum as plastic in 2024; the study came in Mar 2025).
+- **Weekly log, five kinds only:** species newly discovered, rediscovered, reintroduced or tracked; IUCN status changes for Indian species; new protected-area or Ramsar designations; new rules or amendments (WPA, BD Act); reports with a headline number (IUCN Red List, Living Planet Report). Write each as habitat–threat–status, review the last 18 months before Prelims.
+- **Rules that keep changing:** BD Act rules and ABS regulations (2024–25); watch for amendments and the first benefit-sharing cases.
+
 ---
 
 ## 9. Nothing to derive — memorise
