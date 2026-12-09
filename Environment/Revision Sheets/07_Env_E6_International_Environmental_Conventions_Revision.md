@@ -86,6 +86,7 @@
 - **GCF**: **UNFCCC, Cancun 2010** (not UNEP/OECD/WB) (2015). **Adaptation Fund** (Kyoto; Art. 6.4 share). **Loss & damage fund**: COP27 agreed, COP28 operational, World Bank-hosted.
 - **World Bank**: FCPF (partnership, not research grants), BioCarbon Fund ISFL (2015).
 - **IUCN 1948**: union, **not UN** (2015) · **TRAFFIC = WWF + IUCN** (2017) · **BirdLife**: NGO partnership, IBAs; hotspots are Myers’ (2015) · **Earth Hour = WWF** (2014) · **UN-Habitat**: UNGA mandate; CSO and private partners (2017).
+- **IPBES 2012** (secretariat Bonn): “IPCC for biodiversity”; 2019 Global Assessment ~**1 million species** threatened; 2023 invasive aliens; Dec 2024 nexus and transformative change.
 - Finance goals: $100 bn/yr (2009) → **$300 bn/yr by 2035** (COP29) → roadmap to **$1.3 tn** (COP30) → **triple adaptation finance by 2035** (COP30).
 
 ## 4. Climate regime and coalitions *(generative)*
