@@ -4,7 +4,7 @@
 
 Built from: your GS-III Mains PYQ file (285 questions, 2013–2026); Anantam IAS's topic-wise counts of Prelims 2013–2026 for Economy (232 questions) and Science & Technology (183 questions); your Revision Tracker and Subject Coverage as of 15 December; and the Phase 3 row in your Phases database. Anthropology keeps its own plan and its 11:30–1:30 block.
 
-**Revised 15 December 2026** after checking the Economy, Agriculture and Infrastructure units against the UnlockIAS Economy Prelims file (620 questions, 1995–2026) and the LotusArise Economy Mains file (80 questions, 2013–2026). The schedule now leans towards Mains and gives infrastructure more protection. The evidence and the full change list are in *Economy-PYQ-Demand-Insights.md*, Section 7. What changed:
+**Revised 15 December 2026** after checking the Economy, Agriculture and Infrastructure units against the UnlockIAS Economy Prelims file (620 questions, 1995–2026) and the LotusArise Economy Mains file (80 questions, 2013–2026). The schedule now leans towards Mains and gives infrastructure more protection. The evidence and the full change list are in `Economy/PYQ Analysis/GS3-Economy-Mains-Prelims-PYQ-Insights-2013-2026.md`, Section 7. What changed:
 
 - **EC10 is now Jobs, labour and productivity** (6 Jan). International institutions become a list sheet; WTO subsidy rules move into AG3; protectionism and trade agreements move into EC9.
 - **EC11 is now Industry and manufacturing only** (21 Jan).
