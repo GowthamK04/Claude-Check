@@ -12,6 +12,7 @@ Built from: your GS-III Mains PYQ file (285 questions, 2013–2026); Anantam IAS
 - **Space is Tier A and never cut.** Health comes off the never-cut list; its second session is the first evening content cut.
 - **The evening cut order is re-ranked:** IPR is cut last, not second.
 - **Every answer slot names its unit or PYQ:** 12 Agriculture answers and 7 Science & Technology answers are assigned.
+- **Ethics sessions are re-ordered and re-weighted** (16 December) from an audit of your GS-IV PYQ file. Attitude and emotional intelligence no longer take a Saturday each; civil-service values gets two.
 - **Kept from the earlier revision:** EC10 Jobs, labour and productivity; EC11 Industry; IN1 and IN2 as re-cut; land reforms never cut; seven glossary pages.
 
 The evidence is in the repo: `Economy/PYQ Analysis/`, `Agriculture/PYQ Analysis/` and `Science & Technology/PYQ Analysis/`.
@@ -164,7 +165,7 @@ Morning cells name the unit each answer comes from. The PYQ for each slot is in 
 | Wed 23 | Polity rescue 1: Fundamental Rights | **EC2** Inflation and unemployment basics | **ST2** Health, diseases and vaccines — part 1 |
 | Thu 24 | 2 answers: Environment, DM PYQs | **EC3** Poverty, inequality and inclusive growth | CA catch-up: November (2) |
 | Fri 25 | PYQ set 1 | Carryover / 2 answers: EC1, EC2 | CSAT 1 |
-| Sat 26 | Essay outline + 1 answer: EC3 | Recall + glossary + repair **G5** | Ethics 1: Ethics and human interface |
+| Sat 26 | Essay outline + 1 answer: EC3 | Recall + glossary + repair **G5** | Ethics 1: Ethics and human interface, with human values |
 | Sun 27 | **Test 1** | **Full essay 1** | Rest |
 
 ### Week 1 · 28 Dec–3 Jan · Money, banking, markets, budget and tax
@@ -176,7 +177,7 @@ Morning cells name the unit each answer comes from. The PYQ for each slot is in 
 | Wed 30 | Polity rescue 3: Amendment and Basic Structure | **EC6** Financial markets | Buffer |
 | Thu 31 | 2 answers: EC3, EC5 | **EC7** Public finance, budgeting and tax | CA catch-up: October (2) |
 | Fri 1 | PYQ set 2 | Carryover (EC7's tax block first, if it overran) / 2 answers: ST5a, EC5 | CSAT 2 |
-| Sat 2 | Essay outline + 1 answer: EC7 | Recall + glossary + repair **G6** | Ethics 2: Attitude |
+| Sat 2 | Essay outline + 1 answer: EC7 | Recall + glossary + repair **G6** | Ethics 2: Civil-service values I (conscience, dilemmas, law and ethics) |
 | Sun 3 | **Test 2** | Weekly Review + mistake repair | Rest |
 
 ### Week 2 · 4–10 Jan · External sector, jobs, cropping, AI and IT
@@ -200,7 +201,7 @@ Morning cells name the unit each answer comes from. The PYQ for each slot is in 
 | Wed 13 | Polity rescue 7: Constitution and its features | **AG4** Food security: how it was built and how it is delivered | **ST8** IPR and science policy |
 | Thu 14 | 2 answers: AG3, AG4 | **AG5** Marketing and supply chain | CA catch-up: August (2) |
 | Fri 15 | PYQ set 4 | Carryover / 2 answers: AG3, AG4 | CSAT 4 |
-| Sat 16 | Essay outline + 1 answer: AG1 | Recall + glossary + repair (lowest-recall unit) | Ethics 4: Emotional intelligence |
+| Sat 16 | Essay outline + 1 answer: AG1 | Recall + glossary + repair (lowest-recall unit) | Ethics 4: Thinkers I (Indian thinkers and quotations) |
 | Sun 17 | **Test 4** | Weekly Review + **fill the CSE 2027 application** | Rest |
 
 ### Week 4 · 18–24 Jan · Agriculture close, biotechnology, industry
@@ -212,7 +213,7 @@ Morning cells name the unit each answer comes from. The PYQ for each slot is in 
 | Wed 20 | Polity rescue 9: Union and Territory, Citizenship | **ST1** Biotechnology | Drill: biotech and health PYQs |
 | Thu 21 | 2 answers: AG7, ST1 | **EC11** Industry and manufacturing | CA catch-up: July (2) |
 | Fri 22 | PYQ set 5 | Carryover / 2 answers: AG4, ST8 | CSAT 5 |
-| Sat 23 | Essay outline + 1 answer: AG7 | Recall + glossary + repair (lowest-recall unit) | Ethics 5: Thinkers |
+| Sat 23 | Essay outline + 1 answer: AG7 | Recall + glossary + repair (lowest-recall unit) | Ethics 5: Probity in governance I (probity, codes, corruption) |
 | Sun 24 | **Test 5** | **Full essay 3** + **submit the application** | Rest |
 
 ### Week 5 · 25–31 Jan · Space, infrastructure, close
@@ -224,7 +225,7 @@ Morning cells name the unit each answer comes from. The PYQ for each slot is in 
 | Wed 27 | Polity rescue 11: CBI, Lokpal and other bodies | **IN2** Transport, logistics and investment models | Buffer |
 | Thu 28 | 2 answers: ST3, IN1 | **Buffer** (infrastructure has first call) | CA catch-up: June (2) |
 | Fri 29 | PYQ set 6 | Carryover / 2 answers: IN2 (a PPP sector case; UDAN) | CSAT 6 |
-| Sat 30 | Essay outline + 1 answer: your weakest unit | Phase recall: all seven glossary pages | Ethics 6: Public-service values and probity |
+| Sat 30 | Essay outline + 1 answer: your weakest unit | Phase recall: all seven glossary pages | Ethics 6: Civil-service values II (international ethics, corporate governance) |
 | Sun 31 | **Phase-end sectional, 100 Qs** | Analysis + exit review + handoff to Phase 4 | Rest |
 
 **Sequencing logic**
@@ -301,6 +302,31 @@ Agriculture Prelims: about 2 questions a year, a third of them scheme objectives
 | **CA catch-up** ×12 | June to November 2026, newest first, two sessions a month, one pass from one compilation, no note-building. Keep a one-line Science & Tech event log as you go: what it is, how it works, why it is a first, India's role | — | — |
 
 **One date to check against the official paper.** The question on the growth of India's nuclear programme and the fast breeder reactor is dated 2017 in your UnlockIAS GS-III file and 2019 in the Science & Technology insight file.
+
+### Ethics theory (Saturday evenings)
+
+From your GS-IV Mains PYQ file: 258 questions and 3,500 marks for 2013–2026, with every paper complete at 250 marks. Theory is 174 questions and 1,795 marks (51%). Case studies are 84 questions and 1,705 marks (49%); they wait for Phase 7.
+
+| Session | Date | Must cover | Share of theory marks | How often asked |
+|---|---|---|---|---|
+| **1** Ethics and human interface, with human values | 26 Dec | Essence, determinants and consequences of ethics; values vs ethics; means vs ends; ethics in private and public relationships; how family, society and education shape values | 18% + 6% | Every year |
+| **2** Civil-service values I | 2 Jan | Conscience and crisis of conscience; ethical dilemmas and how to resolve them; law vs rules vs ethics, form vs substance; conflict of interest; accountability | 22%, with session 6 | Every year; 15 questions since 2023, the most of any section |
+| **3** Aptitude and foundational values | 9 Jan | Integrity; impartiality and non-partisanship; objectivity; dedication to duty; empathy and compassion; constitutional morality; Mission Karmayogi | 11% | 11 of 14 years; 4 questions in 2025 |
+| **4** Thinkers I: Indian thinkers and quotations | 16 Jan | Gandhi (seven sins, trusteeship, means and ends); Vivekananda; Buddha, Mahavir and Guru Nanak (teachings and their relevance); Ambedkar; Kalam; Tirukkural. A method for "what does this quotation mean to you" | 18%, with February | 13 of 14 years; 24 of 31 questions are quotations |
+| **5** Probity in governance I | 23 Jan | Probity and how to ensure it; code of ethics vs code of conduct; corruption and its causes; work culture; the public service code | 15%, with February | 11 of 14 years |
+| **6** Civil-service values II | 30 Jan | Ethics in international relations (war, aid, refugees, strategic interest); corporate governance and CSR; national security vs human rights; development vs displacement | with session 2 | International ethics every year since 2021 |
+
+**Proposed for February's four Saturdays** (to be fixed in the Phase 4 plan):
+
+- **7** Ethics and human interface II, applied: AI and digital technology in decisions, social media, environmental ethics. Asked in 2021, 2022, 2024, 2025 and 2026.
+- **8** Thinkers II: Socrates, Aristotle, Kant, utilitarianism, Rawls; Weber and Kautilya on administration.
+- **9** Probity in governance II: RTI, citizen's charters, social audit, whistle-blowing, use of public funds, e-governance.
+- **10** Attitude and emotional intelligence, together. They are 9.5% of theory marks, and emotional intelligence has one question since 2023.
+
+**Rules for every Ethics session**
+
+- **End with one 150-word answer**, in the last 15 minutes. Six of the 13 theory questions in 2026 were short scenarios (a professor using AI for an evaluation report, a district magistrate stopping a transfer), so theory alone no longer covers Section A. These answers are extra to the 30-answer floor.
+- **Short revision ladder:** D7 and D45 only.
 
 ---
 
