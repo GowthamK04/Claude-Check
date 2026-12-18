@@ -5,7 +5,7 @@
 
 > **How to use this.** This is your only revision source for 12-B. Read it in 11 minutes, then do the drill at the end with the sheet closed. Each 🪝 line is a memory peg: say the story and the explanation comes with it.
 >
-> **Mains Value: High** — 5 questions, including a 30-marker in 2011.
+> **Mains Value: High** — 7 questions, including a 30-marker in 2011. (Corrected from 5: the 2017 and 2022 questions were added.)
 
 ---
 
@@ -13,6 +13,8 @@
 
 | Year | Question | Marks |
 |---|---|---|
+| 2022 | Using knowledge of the human body to design tools and equipment | — |
+| 2017 | Anthropology and designing of equipment (note) | 10 |
 | 2016 | Role of anthropology in designing defence and other equipment | — |
 | 2012 | Applications of anthropometry in designing (note) | 12 |
 | 2011 | Application of anthropological knowledge in designing equipment | **30** |
