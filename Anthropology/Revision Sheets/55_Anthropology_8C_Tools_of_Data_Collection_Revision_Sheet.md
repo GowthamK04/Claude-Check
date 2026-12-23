@@ -5,7 +5,7 @@
 
 > **How to use this.** This is your only revision source for 8-C. Read it in 18 minutes, then do the drill at the end with the sheet closed. Each 🪝 line is a memory peg: recall the story and the explanation comes with it.
 >
-> **Mains Value: High** — 13 askings since 1995, almost all for 15 or 20 marks since 2009.
+> **Mains Value: High** — 14 askings since 1995, most of them for 15 or 20 marks since 2009.
 
 ---
 
@@ -13,7 +13,8 @@
 
 | Year | Question | Marks |
 |---|---|---|
-| 2025 | Distinguish between pedigree and genealogical methods | 15 |
+| 2025 | Differentiate between pedigree and genealogical analyses, with the history and application of both | 15 |
+| 2022 | PRA and PLA (note) | 10 |
 | 2021 | Discuss various tools of data collection in conducting anthropological research | **20** |
 | 2019 | Evaluate participant observation in producing anthropological knowledge | 15 |
 | 2018 | How is case study method helpful in understanding a social phenomenon? Explain with example | **20** |
@@ -30,7 +31,7 @@
 **What the pattern tells you**
 - Case study and the whole toolkit have each been asked twice for 20 marks, so prepare both as full answers.
 - The 2025 question asked you to *compare* two methods. Expect more "compare" questions.
-- None in 2022, 2023, 2024 or 2026. The 2008 fieldwork-and-tools question is counted in 8-A.
+- None in 2023, 2024 or 2026. The 2008 fieldwork-and-tools question is counted in 8-A.
 
 ---
 
@@ -134,6 +135,14 @@ Every tool answers a different question:
 
 ==A pedigree asks **which gene passed to whom**; a genealogy asks **who counts as whose relative, and what follows**.==
 
+**Their history and uses** (the second half of the 2025 question)
+
+| | Genealogy | Pedigree |
+|---|---|---|
+| History | ==Rivers, Torres Strait 1898==; published 1900 and 1910 | family disease charts in medicine; after Mendel's rediscovery (1900), ==**Farabee (1905)**, an anthropologist, showed that short fingers (brachydactyly) pass on as a dominant trait== |
+| Used for | kin terms, marriage rules, descent and inheritance, residence, migration, land claims | mode of inheritance, carrier risk, genetic counselling, effects of cousin marriage |
+| Limits | memory, politics, ancestors left out | small families, hidden paternity, shared environment |
+
 ### Life history and oral history
 - **Life history:** one person's life, told over many sessions.
   - *Example:* an old Gond woman describing her marriage, the fencing of the forest, the first school, the dam. One life becomes a window on how a community lived through change.
@@ -176,6 +185,23 @@ Every tool answers a different question:
 
 ---
 
+### PRA and PLA (2022)
+
+**In plain words:** first outsiders learned faster (RRA); then villagers did the analysis (PRA); then the learning had to lead to action (PLA).
+
+| | RRA | PRA | PLA |
+|---|---|---|---|
+| Stands for | Rapid Rural Appraisal | Participatory Rural Appraisal | ==Participatory Learning and Action== |
+| When | late 1970s–80s | around 1990 | name used from the mid-1990s |
+| Who analyses | outsiders | villagers; the outsider facilitates | villagers, over a longer process |
+| Aim | quick information | shared understanding and planning | ==learning that leads to community action== |
+
+- **Why the name changed:** the methods had spread beyond villages and beyond appraisal.
+- **Example of action:** Community-Led Total Sanitation — villagers map open defecation themselves, then decide to stop it.
+- **Criticism:** elites can dominate and "participation" can become a ritual (Cooke & Kothari, 2001).
+
+> ==**Line:** PRA hands over the stick; PLA asks what the community will do with it.==
+
 ## 7. The four names to know
 
 | Name | Remember them for |
@@ -202,7 +228,7 @@ Every tool answers a different question:
 1. The Census is a **schedule**, not a questionnaire.
 2. Genealogy (social) ≠ pedigree (biological).
 3. Life history (one person) ≠ oral history (a group).
-4. PRA = Participatory **Rural** Appraisal.
+4. PRA = Participatory **Rural** Appraisal; PLA = Participatory Learning and Action.
 5. Every "evaluate" answer needs **limits** and **triangulation**.
 
 ---
@@ -228,6 +254,8 @@ Every tool answers a different question:
 **Outline**
 
 9. In twenty minutes, write the 2021 answer: hook → watch → ask → trace → read → share → triangulation.
+10. In ten minutes, write the 2022 note on PRA and PLA.
+11. In fifteen minutes, write the 2025 answer: difference, history and uses of both charts.
 
 ---
 

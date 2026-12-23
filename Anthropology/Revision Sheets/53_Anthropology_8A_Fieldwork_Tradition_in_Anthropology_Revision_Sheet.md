@@ -3,7 +3,7 @@
 
 **Exact syllabus wording:** *"Research methods in anthropology: (a) Fieldwork tradition in anthropology."*
 
-> **How to use this.** This is your only revision source for 8-A. Read it in 18 minutes, then do the drill at the end with the sheet closed. Each 🪝 line is a memory peg — recall the story and the facts come with it. **Mains Value: High** — 12 askings from 1998 to 2026, including one in each of the last three papers.
+> **How to use this.** This is your only revision source for 8-A. Read it in 18 minutes, then do the drill at the end with the sheet closed. Each 🪝 line is a memory peg — recall the story and the facts come with it. **Mains Value: High** — 14 askings from 1998 to 2026, including one in every paper since 2022.
 
 ---
 
@@ -14,6 +14,8 @@
 | 2026 | Ethics in anthropological fieldwork (note) | 10 |
 | 2025 | Multispecies, Multi-sited and Critical Ethnography (note) | 10 |
 | 2024 | Discuss the contemporary challenges in fieldwork method in anthropological research | 15 |
+| 2023 | Critically discuss the controversies related to the fieldwork of Malinowski and Mead | **20** |
+| 2022 | Historical development of the fieldwork tradition till recent times | 15 |
 | 2020 | Experiential ethnography (note) | 10 |
 | 2018 | Define ethnography and present a brief history of ethnography studies | **20** |
 | 2017 | Elucidate the basic characteristics of anthropological fieldwork methods | 15 |
@@ -27,10 +29,11 @@
 **Before 1995 (not counted):** 1981, 1983, 1984, 1985, 1986 (the informant), 1987, 1988 and 1989.
 
 **How the questions have moved**
-- Until 2018 the questions asked for **the history**.
-- Since 2020 they ask about **fieldwork now**: new forms, challenges, ethics.
-- Recent ones are mostly **10-mark notes**.
-- A 15–20-mark question on history or challenges is due.
+- Until 2018 the questions asked for **the history**. It came back in 2022, "till recent times" — so finish phase 5.
+- Since 2020 they mostly ask about **fieldwork now**: new forms, challenges, ethics.
+- 2023 asked for a **critique** of two classic fieldworkers, for 20 marks.
+- 2025 and 2026 were **10-mark notes**; 2022–24 were worth 15–20.
+- So prepare one full answer each on history, challenges and the controversies, plus the short notes.
 
 *Sources: your 1995–2021 compilation (Unit 8), Edukemy, and the 2024–2026 papers.*
 
@@ -44,7 +47,7 @@
 - **Ethnography:** ==(1) the **process** — fieldwork centred on participant observation; (2) the **product** — the written account of a people's way of life.== From Greek *ethnos* (people) + *graphein* (to write).
 - **Ethnology:** comparing cultures and building theory from ethnographic material. **Ethnography describes; ethnology compares.**
 
-## 2. The five phases — the history questions (1998, 2011, 2014, 2016, 2018)
+## 2. The five phases — the history questions (1998, 2011, 2014, 2016, 2018, 2022)
 
 ### Phase 1 — Armchair (to c. 1890)
 🪝 *Asked whether he had ever met the "savages" he wrote about, Frazer is said to have replied "God forbid!"* (This is an anecdote — call it one.)
@@ -113,6 +116,28 @@ These books study one people in one place, written in the "ethnographic present"
 | **Collaborative / auto-ethnography** | Co-research with the community; one's own group as the field | Lassiter 2005; Reed-Danahay 1997 |
 
 > **Answer line:** "Each phase answered the weakness of the one before: the armchair lacked **data**, the expedition **depth**, the lone fieldworker **reflexivity**."
+
+### The Malinowski and Mead controversies in full (2023)
+
+**Malinowski**
+- ==**The *Diary* (1967):**== published after his death; it showed irritation and contempt for the people he praised in print. Was the "native's point of view" a pose?
+- ==**Women left out — Annette Weiner (1976):**== she went back to the Trobriands and showed that women's wealth (banana-leaf bundles and skirts) was central to mortuary exchange. Malinowski had given it little attention.
+- **Colonial silence:** he said little about how traders, missionaries and officials shaped the islands (Asad 1973).
+- **In his defence — Geertz (1974):** you don't have to love or become the people; you have to grasp the concepts they think with.
+
+**Mead**
+- **Her claim (1928):** Samoan adolescence was calm, so teenage turmoil is cultural, not biological.
+- ==**Freeman (1983):**== Samoa was strict and competitive; her young informants had misled her by joking.
+- **Weak points:** about nine months in the field, a small group of girls, a question set by the nature–nurture debate.
+- **In her defence:** Freeman worked at another time and with male chiefs, while Mead worked with adolescent girls. ==**Shankman (2009)**== found the hoaxing evidence badly flawed.
+
+**What the two controversies teach**
+1. The fieldworker's age, gender and politics shape the data → **reflexivity**.
+2. **Restudies** matter (Weiner, Freeman).
+3. Every ethnography is a **partial truth** (*Writing Culture*, 1986).
+4. The method survived: long stay, local language and participant observation are still the standard.
+
+> ==**Line:** the controversies didn't end fieldwork; they ended the idea of the invisible fieldworker.==
 
 ## 3. Characteristics of fieldwork (2017) — list all ten
 
@@ -214,10 +239,12 @@ Fieldwork can also *unmake* theory: Leach (1954) found Kachin political systems 
 | Dube | 1955 | *Indian Village* |
 | Nader | 1972 | Studying up |
 | Asad | 1973 | Colonial encounter |
+| Weiner | 1976 | Trobriand women's wealth |
 | Freeman | 1983 | Mead critique |
 | Clifford & Marcus | 1986 | *Writing Culture* |
 | Marcus | 1995 | Multi-sited |
 | Boellstorff | 2008 | Digital |
+| Shankman | 2009 | Defence of Mead |
 | Kirksey & Helmreich | 2010 | Multispecies |
 | Tsing | 2015 | Matsutake |
 | AAA | 1971 | Ethics principles |
@@ -256,6 +283,7 @@ Fieldwork can also *unmake* theory: Leach (1954) found Kachin political systems 
 **Outline**
 
 12. In **twenty minutes**, write the 2018 answer: definition → five phases → closing line.
+13. In **twenty minutes**, write the 2023 answer: Malinowski → Mead → what both teach.
 
 ---
 

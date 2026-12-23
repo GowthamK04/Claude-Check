@@ -5,7 +5,7 @@
 
 > **How to use this.** This is your only revision source for 9.7-B. Read it in 15 minutes, then do the drill with the sheet closed. Each 🪝 line is a memory peg — say the story and the explanation comes with it.
 >
-> **Mains Value: High** — 12 questions since 1995. High altitude alone has been asked 7 times, including for 30 marks in 2011.
+> **Mains Value: High** — 13 questions since 1995. High altitude alone has been asked 7 times, including for 30 marks in 2011.
 
 ---
 
@@ -14,6 +14,7 @@
 | Year | Question | Marks |
 |---|---|---|
 | 2021 | What is acclimatization? Adaptive responses to high altitude and cold | **20** |
+| 2018 | Do Allen's rule and Bergmann's rule hold for human populations? Explain with examples | 15 |
 | 2017 | Responses and acclimatization to high-altitude stress | 15 |
 | 2015 | Physiological responses and acclimatization to cold | 15 |
 | 2014 | What are the stresses at high altitude? How do cardio-respiratory functions help native highlanders? | 15 |
@@ -134,7 +135,7 @@
 
 > ==**Line:** at altitude, Andeans carry more oxygen; Tibetans move more air and blood (Beall).==
 
-## 6. Body form — the ecological rules (1997, 2007)
+## 6. Body form — the ecological rules (1997, 2007, 2018)
 
 - ==**Bergmann's rule (1847):** in colder climates bodies are larger and heavier, giving less surface area per unit of mass.==
 - ==**Allen's rule (1877):** in colder climates limbs are shorter.==
@@ -143,6 +144,23 @@
 - **Caveat:** these are tendencies, not laws — nutrition, clothing, migration and small-bodied peoples all complicate them.
 
 > **Line:** surface area relative to mass decides how fast a body gains or loses heat.
+
+### Do the rules hold for humans? (2018)
+
+==**Answer:** yes as broad trends, not as laws.==
+
+**Evidence for:**
+- Dinka and Nuer (tall, long limbs) vs Inuit (stocky, short limbs)
+- ==**Roberts (1953):** average body weight falls as mean annual temperature rises==
+
+**Evidence against, or limits:**
+- ==**Foster & Collard (2013):** Bergmann's rule shows up only when groups are very far apart in climate== (more than about 50° of latitude or 30°C); it held for the northern hemisphere, but not for the southern on its own
+- the link has weakened since the 1950s as nutrition changed
+- clothing, fire and housing buffer the climate
+- migration — many peoples have not lived long in their present climate
+- small-bodied peoples of hot, humid forests
+
+> ==**Line:** the rules describe a tendency across extremes of climate; culture, nutrition and migration blur it in between.==
 
 ## 7. High altitude vs hot desert (1995)
 
@@ -192,6 +210,7 @@
 **Outline**
 
 8. In twenty minutes, write the 2011 native-highlanders answer.
+9. In fifteen minutes, write the 2018 answer: both rules, evidence for, evidence against, verdict.
 
 ---
 

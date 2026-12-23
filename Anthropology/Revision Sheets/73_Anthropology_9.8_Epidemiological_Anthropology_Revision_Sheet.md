@@ -5,7 +5,7 @@
 
 > **How to use this.** This is your only revision source for 9.8. Read it in 18 minutes, then do the drill at the end with the sheet closed. Each 🪝 line is a memory peg: say the story and the explanation comes with it.
 >
-> **Mains Value: High** — 22 questions since 1996 (your tracker said 8). Five of them came in the last three papers.
+> **Mains Value: High** — 23 questions since 1996 (your tracker said 8). Six of them came in the last three papers.
 
 ---
 
@@ -14,6 +14,7 @@
 | Year | Question | Marks |
 |---|---|---|
 | 2026 | Health as a cultural construct (note) | 10 |
+| 2025 | How anthropologists assess the nutritional status of a community; the intersection of ecology, culture and social inequality in nutritional anthropology | **20** |
 | 2025 | "GWAS advanced our understanding of health and disease" — discuss | — |
 | 2025 | Foetal origin of adult diseases and David Barker's contribution | — |
 | 2024 | Lifestyle diseases and their impact on human health | — |
@@ -141,7 +142,7 @@
 
 > ==**Line:** lifestyle diseases are mismatch diseases — bodies built for scarcity meeting abundance.==
 
-## 6. Nutritional-deficiency diseases (1996, 2000, 2023)
+## 6. Nutritional-deficiency diseases (1996, 2000, 2023, 2025)
 
 🪝 *1935: **Cicely Williams** (Gold Coast) named **kwashiorkor** from the Ga language — "the sickness of the child displaced from the breast by a new baby".*
 
@@ -173,6 +174,28 @@
 - ==**India (NFHS-5):** 35.5% of under-fives stunted · 19.3% wasted · 32.1% underweight.==
 - **Programmes:** ICDS (1975) · PM POSHAN · POSHAN Abhiyaan (2018) · Anaemia Mukt Bharat · iodised salt.
 - **Nutritional ecology:** ==nixtamalisation (treating maize with lime) prevents pellagra== · dal with rice · food taboos, feeding order and polished rice can harm.
+
+### Assessing nutritional status, and intersectionality (2025)
+
+==**How it is assessed — ABCD:**==
+
+| | What is measured |
+|---|---|
+| **A**nthropometric | height, weight, mid-upper arm circumference (MUAC), skinfolds |
+| **B**iochemical | haemoglobin, ferritin, vitamin A, iodine |
+| **C**linical | oedema, Bitot's spots, goitre, rickets |
+| **D**ietary | 24-hour recall, food-frequency questionnaire |
+
+- ==**Cut-offs:** below −2 SD = stunted, wasted or underweight · below −3 SD = severe · MUAC below 11.5 cm (6–59 months) = severe acute malnutrition.==
+- **What anthropologists add:** living with households shows who eats first, which foods are taboo and which months are hungry.
+
+**Why ecology, culture and inequality must be read together** (*intersectionality* — Crenshaw's term, 1989):
+- **Ecology** decides what food is available — soil, season, forest access.
+- **Culture** decides what counts as food and who eats it — taboos, eating less in pregnancy, women eating last.
+- **Inequality** decides who can get it — land, wages, caste, gender; Sen's "entitlements".
+- *Example:* a tribal woman loses forest foods (ecology), eats last (culture) and depends on polished ration rice (inequality). ==Her anaemia comes from all three at once, so iron tablets alone won't fix it.==
+
+> ==**Line:** a deficiency is measured in the body, but ecology, culture and inequality produce it together.==
 
 ## 7. Comparisons
 
@@ -219,6 +242,7 @@
 **Outline**
 
 8. In twenty minutes, write the 2014 answer on the role of anthropology.
+9. In twenty minutes, write the 2025 answer on nutritional status: ABCD, then ecology + culture + inequality.
 
 ---
 

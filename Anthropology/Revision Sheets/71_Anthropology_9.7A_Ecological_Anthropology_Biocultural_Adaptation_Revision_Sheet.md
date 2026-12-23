@@ -5,7 +5,7 @@
 
 > **How to use this.** This is your only revision source for 9.7-A. Read it in 15 minutes, then do the drill at the end with the sheet closed. Each 🪝 line is a memory peg: say the story and the explanation comes with it.
 >
-> **Mains Value: High** — 12 questions since 1995, including 20-markers in 2016, 2018 and 2019, and a new angle in 2026.
+> **Mains Value: High** — 13 questions since 1995, including 20-markers in 2016, 2018 and 2019, and new angles in 2025 and 2026.
 
 ---
 
@@ -14,6 +14,7 @@
 | Year | Question | Marks |
 |---|---|---|
 | 2026 | How do religious beliefs help people devise cultural mechanisms to adapt to their environment? | 15 |
+| 2025 | How political economy is integrated with ecological and adaptability perspectives in biocultural anthropology | 15 |
 | 2020 | Biocultural responses to extreme climatic events | 15 |
 | 2019 | "Human adaptations are always biocultural" — discuss with reference to high altitude | **20** |
 | 2018 | Distinguish adaptation, adaptability and acclimatization, with examples | **20** |
@@ -157,7 +158,27 @@ Questions on heat, cold and altitude are counted in 9.7-B.
 
 > ==**Line:** religion can encode ecological wisdom — but its adaptive value must be tested, not assumed.==
 
-## 7. The four names to know
+## 6A. Political economy in biocultural anthropology (2025)
+
+🪝 ***Nuñoa, Peru, studied twice.** In the 1960s Baker's team asked how people cope with altitude. A later project led by **R. Brooke Thomas**, with **Leatherman**, asked who was poor, who was ill and why.*
+
+- **In plain words:** ecology asks how people cope with a stress. ==**Political economy** asks why some people face more of it and have less to cope with== — who owns land, who sets wages, who gets health care.
+- **Why it was added:** poverty is a stress too. Calling a poor child's small body an "adaptation" hides the cause — Seckler's =="small but healthy"== claim (1982), rejected by critics such as Martorell.
+- ==**Key book:** Goodman & Leatherman (eds), *Building a New Biocultural Synthesis* (1998).==
+
+**How the three fit together:**
+1. markets, land ownership and state policy shape the local environment
+2. so stress is **unequal**
+3. the capacity to cope (**adaptability**) depends on resources
+4. the **body records it** — stunting, anaemia, illness
+5. illness cuts work and income, and the loop starts again
+
+- **India:** loss of forest access → poorer diet and heavier wage work → anaemia and stunting. The stress looks ecological; its cause is political.
+- **Caution:** don't drop ecology, and don't show people as helpless — they also resist, migrate and share.
+
+> ==**Line:** ecology explains the stress, political economy explains who bears it, and biology shows the cost.==
+
+## 7. The five names to know
 
 | Name | Remember them for |
 |---|---|
@@ -165,6 +186,7 @@ Questions on heat, cold and altitude are counted in 9.7-B.
 | **Rappaport** (1968) | ritual regulating an ecosystem |
 | **Harris** | cultural materialism; the sacred cow |
 | **Livingstone** (1958) | yams → malaria → HbS |
+| **Goodman & Leatherman** (1998) | political economy in biocultural anthropology |
 
 ## The traps
 1. **Acclimatization (natural) ≠ acclimation (laboratory).**
@@ -192,6 +214,7 @@ Questions on heat, cold and altitude are counted in 9.7-B.
 **Outline**
 
 9. In twenty minutes, write the 2018 answer.
+10. In fifteen minutes, write the 2025 answer: Nuñoa studied twice, the five-step loop, an Indian example.
 
 ---
 
