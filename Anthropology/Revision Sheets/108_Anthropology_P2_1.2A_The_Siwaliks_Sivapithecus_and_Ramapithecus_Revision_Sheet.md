@@ -52,14 +52,33 @@ As the Himalaya rose, ==rivers buried 18 million years of life== at its foot. In
 2. **Seven floors.** Oldest at the bottom. 2, 2, 3.
    - 🪝 ==Kind Chachi Never Drinks Tea Past Breakfast.==
    - Chinji: apes come in. Dhok Pathan: apes go out.
+
+   ![Sketch: the seven floors](images/108_1.2A_1_seven_floors.png)
+
 3. **Who lived there.** Large ape, giant ape, possible gibbon, lemur-like leaf-eaters, later monkeys. Old lists are too long: *Bramapithecus*, *Sugrivapithecus* and *Ramapithecus* are now *Sivapithecus*.
+
+   ![Sketch: the belt and its sites](images/108_1.2A_2_belt_and_sites.png)
+
 4. **Meet Sivapithecus.** Go round it: teeth → face → limbs → life. Bent upper arm, ==on all fours along branches==. Fruit in the canopy. Males 30–70 kg, ==big canines in males, small in females==.
+
+   ![Sketch: two faces](images/108_1.2A_6_two_faces.png)
+
 5. **A broken jaw, a great name.** *Because* Darwin tied small canines to tools and upright walking, one small canine seemed to promise everything. *Kenyapithecus* (Leakey, Fort Ternan, about 14 Ma) was added.
    - 🪝 *Brevirostris* = short snout.
 6. **The seed-eaters.** *Because* stone tools were far younger than the "first hominid", something else must have changed the teeth. ==Phase 1: small objects. Phase 2: meat, tools, hunting.==
    - Right: food before weapons; living primates as evidence. Wrong: male geladas have huge canines; they do not walk upright; *Ramapithecus* was an ape; early hominins lived among trees.
+
+   ![Sketch: the seed-eater's fan](images/108_1.2A_5_seed_eaters_fan.png)
+
 7. **The case falls apart.** 🪝 ==Clock, jaws, sexes, face.== The name *Sivapithecus* (1910) is older than *Ramapithecus* (1934), so it wins: ==law of priority==.
+
+   ![Sketch: one fragment, two jaws](images/108_1.2A_3_one_fragment_two_jaws.png)
+
+   ![Sketch: two places for one ape](images/108_1.2A_4_two_places_for_one_ape.png)
+
 8. **The forest breaks up.** Himalaya rises → seasonal monsoon → no fruit for months → forest in patches → large fruit-eater dies out. Grass rules by about 6 Ma. The orangutan line lives on in South-East Asia.
+
+   ![Sketch: forest to grass](images/108_1.2A_7_forest_to_grass.png)
 
 **! Where it breaks (use for "critically"):** the body disagrees with the face · teeth are not animals · names keep moving · Kapi is one tooth · the best finds are in Pakistan.
 
@@ -140,3 +159,5 @@ As the Himalaya rose, ==rivers buried 18 million years of life== at its foot. In
 ---
 
 **Links:** 1.2-B Narmada Man · 4-D S. R. K. Chopra · Paper I, 1.4 fossil primates and 1.6 hominins
+
+*The sketches sit in the `images` folder next to this file. Keep the two together.*

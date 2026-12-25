@@ -48,16 +48,36 @@ People learned to ==grow food==, so they could ==stay==. But each region grew wh
    - ==Neolithic = food production, not just polished tools and pots.==
 2. **First villages.** Mehrgarh is at the foot of the Bolan Pass, *because* that is the road from the west. The new, later date suggests wheat, barley and goats ==spread from the west==; zebu cattle were local.
 3. **Many regions.** *Because* ==rain decides the crop, ground decides the house, neighbours decide the style==. Go clockwise: Mehrgarh, Burzahom, Mahagara, Chirand, Kuchai, Daojali Hading, Utnur.
+
+   ![Sketch: seven Neolithic regions](images/103_1.1C_1_seven_regions.png)
+
 4. **Kashmir digs in.** *Because* winters are hard and karewa soil is soft. Pits: narrow mouth, wide base, post-holes, birch roof. Period II: pits filled, houses above. Bone harpoons and needles; stone harvesters with holes. Dead under the floor.
    - 🪝 *Burza* is Kashmiri for birch: Burzahom, the place of the birch roof.
+
+   ![Sketch: the pit house of Burzahom](images/103_1.1C_2_pit_house.png)
+
 5. **South herds cattle.** *Because* the plateau is dry. Pen → heap → burn → mound. A mound grew in three or four generations. Villages on granite hilltops from c. 2000 BCE. Axes made in bulk at Hiregudda by c. 1400 BCE.
+
+   ![Sketch: pen, heap, burn, mound](images/103_1.1C_6_ash_mound.png)
+
 6. **North-East looks east.** *Because* its neighbours are Myanmar and south China. Sites: Daojali Hading, Sarutaru, Selbalgiri, Napachik. Few dates, acid soil. Iron hoes still keep the old shape (Rao, 1977); jhum goes on.
+
+   ![Sketch: shouldered celt and cord-marked pot](images/103_1.1C_7_celt_and_pot.png)
+
 7. **Copper in the Deccan.** Copper was scarce, so ==stone blades did most of the work==. The change was social: big house beside the granary → a chief? After 1000 BCE: round huts, more sheep, undernourished infants.
    - 🪝 ==S-H-M-J==: Savalda, (Late) Harappan, Malwa, Jorwe.
+
+   ![Sketch: the Deccan line](images/103_1.1C_5_deccan_line.png)
+
 8. **Great stones.** *Because* a settled community wants its dead remembered. Mostly burials, often of collected bones. Not newcomers: a slow change inside southern villages, 1400–1250 BCE; ==the first layers have no iron==.
    - Vidarbha: circles. Karnataka: dolmens, alignments. Kerala: umbrella stone, hat stone, rock-cut chamber. Tamil Nadu: cists, urns (Adichanallur).
+
+   ![Sketch: six kinds of megalith](images/103_1.1C_3_six_megaliths.png)
+
 9. **Stones that still speak.** Khasi–Jaintia: tallest upright = ==mother's brother==, flat stone = ==ancestress==. Bones move from family cist to clan cist. Naga: the feast-giver earns the stone. Also seats, markets, boundaries.
    - ==A big stone does not prove a king.==
+
+   ![Sketch: a clan group in stone](images/103_1.1C_4_clan_group_in_stone.png)
 
 **! Where it breaks (use for "critical"):** ages overlap · the revolution was slow · dates keep moving · a megalith is not a people · we dig graves and miss homes.
 
@@ -135,3 +155,5 @@ People learned to ==grow food==, so they could ==stay==. But each region grew wh
 ---
 
 **Links:** 1.1-B Mesolithic · 1.1-D Harappan · 1.1-E Iron Age and Ganga plain · 1.3 Ethno-archaeology · 6.1-B tribes · Paper I, 1.8(b)
+
+*The sketches sit in the `images` folder next to this file. Keep the two together.*
