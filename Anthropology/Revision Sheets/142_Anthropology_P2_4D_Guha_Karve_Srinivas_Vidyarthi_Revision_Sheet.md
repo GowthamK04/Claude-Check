@@ -81,7 +81,7 @@
 |---|---|---|
 | ==Guha==, Harvard | six types; Survey | 1935 |
 | ==Karve==, Berlin | zones; cluster; epic | 1953, 1961, 1967 |
-| Chopra, Birmingham | primates, fossils | 1969 |
+| Chopra, Zurich | primates, fossils | 1969 |
 | ==Srinivas==, Bombay, Oxford | field-view, Sanskritization | 1952, 1966, 1976 |
 | Vidyarthi, Lucknow, Chicago | sacred complex; Nature–Man–Spirit | 1961, 1963 |
 

@@ -34,7 +34,7 @@
 | | | | |
 |---|---|---|---|
 | **Land, leaks** | **1 Meaning.** Food, kin, spirit, name, vote. No paper. | **2 Four leaks.** Debt; false name; grab; ==State== (largest, lawful). | **3 Regions.** Centre: mines. West: lenders. South: settlers. North-East: titles. |
-| **Debt** | **4 Why.** Hungry months, illness, duties; one man, four hats. | **5 Old proof.** Santal ==kamioti, harwahi== bonds; 1855. | **6 Remedies.** LAMPS, TRIFED, groups; new loan apps. |
+| **Debt** | **4 Why.** Hungry months, illness, duties; one man, four hats. | **5 Old proof.** Santal ==kamioti, harwahi== bonds; 1855. | **6 Remedies.** Study Team 1969: long credit, ==and== income to repay. LAMPS, TRIFED; new loan apps. |
 | **Law** | **7 Constitution.** ==Fifth Schedule 5(2)==; Sixth; 19(5), 46, 244, 275, ==338A==. | **8 Laws.** ==CNT 1908==, SPT 1949, ==1 of 1970==, 170B, PESA, FRA; ==Samatha 1997==. | **9 Result.** ==Telangana 2026==: 2.06 lakh acres found, 81,335 back. |
 | **Labour, jobs** | **10 Shift.** Cultivators 44.7 to ==34.5==; labourers 36.9 to ==44.5== (2001–11). | **11 Bondage.** ==Breman==: hali, neo-bondage. Act of 1976. | **12 Reservation.** 7.5 per cent; representation, not a job scheme. |
 
@@ -130,14 +130,15 @@
 
 ---
 
-## Nine names that earn marks
+## Ten names that earn marks
 
 | Name | Year | Line |
 |---|---|---|
 | C. von Fürer-Haimendorf | 1982 | Tribes of India: Gond land lost again |
 | Jan Breman | 1974, 1985 | Hali; neo-bondage in south Gujarat |
 | Verrier Elwin | 1939–43 | Loss of nerve; land and forest |
-| Dhebar Commission | 1961 | Land, forest, debt in Scheduled Areas |
+| Dhebar Commission | 1961 | No transfer without the Collector's leave; the State as trustee |
+| Nadeem Hasnain | 1982 | Kolta of Jaunsar-Bawar: debt, bondage, loss of land |
 | Bhuria Committee | 1995 | Self-rule; led to PESA |
 | Samatha case | 1997 | No private mining lease in Scheduled Areas |
 | Xaxa Committee | 2014 | Enough law, weak will; State as taker |
