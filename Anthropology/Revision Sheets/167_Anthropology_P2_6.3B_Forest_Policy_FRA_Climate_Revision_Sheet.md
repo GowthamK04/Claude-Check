@@ -8,7 +8,7 @@
 
 ## In one breath
 
-For tribes the forest is ==food, purse, medicine and god==. The Acts of ==1865, 1878 and 1927== made it State property, and rights became "privileges". The policy of ==1952== kept the gate; ==1972== and ==1980== made it higher. ==1988== opened a window, and ==JFM== (1990) let villages share. The ==Forest Rights Act, 2006== gives three keys: a family's plot, a village's forest, a people's habitat. About half the claims have won titles; community rights lag. Now ==climate change== hits first those who did least to cause it.
+For tribes the forest is ==food, purse, medicine and god==. The Acts of ==1865, 1878 and 1927== made it State property, and rights became "privileges". The policy of ==1952== kept the gate; ==1972== and ==1980== made it higher. ==1988== opened a window, and ==JFM== (1990) let villages share. The ==Forest Rights Act, 2006== gives three keys: a family's plot, a village's forest, a people's habitat. By June 2026 there were 54 lakh claims and 25 lakh titles; community rights lag. Now ==climate change== hits first those who did least to cause it.
 
 **The chain:** 1 Home → 2 Gate → 3 New guard → 4 Key → 5 Opened → 6 Sticks → 7 Sky turns → 8 Two ways → ! Where it breaks
 
@@ -35,7 +35,7 @@ For tribes the forest is ==food, purse, medicine and god==. The Acts of ==1865, 
 |---|---|---|---|
 | **Home and gate** | **1 Forest.** Food, purse, house, medicine, god; ==MFP==; symbiosis (Roy Burman). | **2 Gate.** ==1865, 1878== (reserved, protected, village), 1894, ==1927==; Brandis, Baden-Powell. | **3 Revolts.** Rampa 1879, 1922; Bastar 1910; forest satyagraha. |
 | **Guard and key** | **4 Guard.** 1952, 1972, 1976, ==1980==; turn in ==1988==; JFM 1990; PESA 1996. | **5 Key.** ==FRA 2006==: plot, village forest, habitat; 13 December 2005; 4 hectares. | **6 Process.** Gram Sabha, sub-division, district; no eviction before. |
-| **Result** | **7 Gains.** ==Mendha Lekha 2009, Soliga 2011, Baiga 2015==. | **8 Size.** About 51 lakh claims, 25 lakh titles. | **9 Locks.** No reason given; CFR ignored; planting; order of ==13 February 2019==. |
+| **Result** | **7 Gains.** ==Mendha Lekha 2009, Soliga 2011, Baiga 2015==. | **8 Size.** 54 lakh claims, 25.4 lakh titles, 18 lakh refused (June 2026). | **9 Locks.** No reason given; CFR ignored; planting; orders of ==13 February 2019, 6 November 2026==. |
 | **Sky and share** | **10 Climate.** Exposure, sensitivity, capacity; Changpa, Gond, Naga, Nicobarese. | **11 Second blow.** Green grabbing; climate justice. | **12 Share or right.** ==Arabari==, JFM; CFR; van panchayat. |
 
 ---
@@ -59,7 +59,7 @@ For tribes the forest is ==food, purse, medicine and god==. The Acts of ==1865, 
 
    ![Sketch: Rights won](images/167_6.3B_7_rights_won.png)
 
-6. **Why the key sticks.** Half the claims have no title, *because* ==the old owner sits at the desk==. February 2019.
+6. **Why the key sticks.** Over half the claims have no title, *because* ==the old owner sits at the desk==. 18 lakh refused by June 2026.
 
    ![Sketch: Five leaks of a claim](images/167_6.3B_3_five_leaks.png)
 
@@ -115,7 +115,8 @@ For tribes the forest is ==food, purse, medicine and god==. The Acts of ==1865, 
 ## Cases to carry
 
 - ==Loss:== Baiga, *bewar* · Rampa 1879, 1922 · Bastar 1910 · evictions 2002–04.
-- ==Gain:== Mendha Lekha 2009 · Soliga 2011 · Baiga 2015 · Niyamgiri 2013.
+- ==Gain:== Mendha Lekha 2009 · Soliga 2011 · Baiga 2015 · Niyamgiri 2013 · Paudi Bhuyan 2024.
+- ==June 2026:== 54.01 lakh claims, 25.42 lakh titles, 18.13 lakh refused, 10.46 lakh waiting.
 - ==Share:== Arabari 1971–72 · van panchayats 1931 · clan forests of the North-East.
 
 ---

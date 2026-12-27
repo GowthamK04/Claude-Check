@@ -36,7 +36,7 @@ Change enters by five roads: ==market, mission, mine and mill, metro, ministry==
 | | | | |
 |---|---|---|---|
 | **Roads, neighbour** | **1 Five roads.** ==Market, mission, mine and mill, metro, ministry==. | **2 Contact.** ==Bose 1941; Sinha==, Bhumij; ==Kalia 1959==, tribalization. | **3 Faith.** Tana Bhagat 1914; church; Sarna, Donyi-Polo. |
-| **Mine, mill** | **4 Mine.** Jharia, Noamundi, Bailadila; ==Samatha 1997==; DMF 2015. | **5 Mill.** Jamshedpur 1907; ==Vidyarthi== at Hatia; ==Orans 1965==. | **6 Result.** Low jobs; tribal share down to 26 per cent; Jharkhand 2000. |
+| **Mine, mill** | **4 Mine.** Jharia, Noamundi, Bailadila; ==Samatha 1997==; DMF 2015, and 488 villages missed (CAG 2026). | **5 Mill.** Jamshedpur 1907; ==Vidyarthi== at Hatia; ==Orans 1965==. | **6 Result.** Low jobs; tribal share down to 26 per cent; Jharkhand 2000. |
 | **Metro, ministry** | **7 Town.** 10 per cent urban, 2011; ==Cohen==, retribalization; house workers. | **8 Plans.** 1952, 1954, ==1974–75==, 1996, 2006, 2023–24. | **9 Nature.** Planned, uneven, quick and slow, stratifying. |
 | **World, kinds** | **10 Global.** 1991; jobs, mines, seeds; ==Araku coffee==, Warli, Kani. | **11 Four directions.** Caste, class, nation, roots. | **12 Xaxa 1999.** Classes grow; the tribe stays a people. |
 
@@ -112,6 +112,7 @@ Change enters by five roads: ==market, mission, mine and mill, metro, ministry==
 
 - ==Mine and mill:== Jharia · Noamundi · Bailadila · Jamshedpur 1907 · Hatia · Bokaro.
 - ==Town:== Oraon house workers in Delhi · Sarhul march, Ranchi.
+- ==New, 2026:== CAG on mine funds in Keonjhar and Sundargarh: 488 mine-side villages without a project · PM-JANMAN: 2.5 of 4.74 lakh houses built by December 2025.
 - ==World:== Araku coffee · Warli and Gond art · Birhor rope · Kani.
 
 ---

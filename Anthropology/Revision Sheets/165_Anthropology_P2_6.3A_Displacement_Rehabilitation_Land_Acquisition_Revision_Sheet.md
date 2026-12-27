@@ -8,7 +8,7 @@
 
 ## In one breath
 
-Since 1947 some ==six crore== people have been moved or hurt by projects; about ==two in five== were tribal, though tribes are one in twelve. ==Michael Cernea== names eight risks, from landlessness to the breaking of community. Dams (==Hirakud, Narmada==), mines, steel towns and parks did it. Women, common land and shared life go uncounted. The ==1894 Act== paid for land; the ==2013 Act== adds consent, social impact study and rehabilitation, with gaps. At ==Niyamgiri== twelve Gram Sabhas said no, and the hill stands. The real test: can people say ==no==, and are they ==better off== after a yes?
+Between 1947 and 2000 over ==six crore== people were moved or hurt by projects; about ==two in five== were tribal, though tribes are one in twelve. ==Michael Cernea== names eight risks, from landlessness to the breaking of community. Dams (==Hirakud, Narmada==), mines, steel towns and parks did it. Women, common land and shared life go uncounted. The ==1894 Act== paid for land; the ==2013 Act== adds consent, social impact study and rehabilitation. In ==November 2026== the Supreme Court called Gram Sabha consent a must in Scheduled Areas. At ==Niyamgiri== twelve Gram Sabhas said no, and the hill stands. The real test: can people say ==no==, and are they ==better off== after a yes?
 
 **The chain:** 1 Who pays → 2 Eight posts → 3 Dams → 4 Mines, parks → 5 Women → 6 Body → 7 1894–2013 → 8 Niyamgiri → ! Where it breaks
 
@@ -35,10 +35,10 @@ Since 1947 some ==six crore== people have been moved or hurt by projects; about 
 
 | | | | |
 |---|---|---|---|
-| **The bill** | **1 Size.** About six crore (Fernandes); ==40 in 100 tribal==; a third resettled. | **2 Eight posts.** ==Cernea==: land, job, home, rank, food, health, commons, kin. | **3 Four stages.** ==Scudder and Colson==: plan, move, try, settle. |
-| **Places** | **4 Dams.** Hirakud; Narmada, ==245== villages; Koel-Karo dropped 2003; Polavaram. | **5 Mines, steel.** Rourkela, Bailadila, Singrauli; ==Kalinganagar 2006==. | **6 Parks.** Baiga of Kanha; Khadia of Simlipal. |
+| **The bill** | **1 Size.** Over six crore, 1947–2000 (Fernandes); ==40 in 100 tribal==; a third resettled. | **2 Eight posts.** ==Cernea==: land, job, home, rank, food, health, commons, kin. | **3 Four stages.** ==Scudder and Colson==: plan, move, try, settle. |
+| **Places** | **4 Dams.** Hirakud; Narmada, ==245== villages; Koel-Karo dropped 2003; Polavaram, 1.06 lakh families. | **5 Mines, steel.** Rourkela, Bailadila, Singrauli; ==Kalinganagar 2006==. | **6 Parks.** Baiga of Kanha; Khadia of Simlipal. |
 | **People** | **7 Women.** No title; adult son counted, daughter not; ==Baviskar==. | **8 Health.** Year 0, 1–3, 4–10, next; "grieving for a lost home". | **9 Society.** Clan land, council, marriage, grove, family. |
-| **Law and hill** | **10 1894, 2013.** Price only; now ==SIA, consent 70–80, up to 4 times, R&amp;R==. | **11 Tribal clauses.** ==Sections 41, 42==; 13 Acts outside; State exemptions. | **12 Niyamgiri.** ==18 April 2013==; 12 of 12 said no; 2014, 2016. |
+| **Law and hill** | **10 1894, 2013.** Price only; now ==SIA, consent 70–80, up to 4 times, R&amp;R==. | **11 Tribal clauses.** ==Sections 41, 42==; consent a must (Supreme Court, ==18 November 2026==); 13 Acts outside. | **12 Niyamgiri.** ==18 April 2013==; 12 of 12 said no; next hill, Sijimali. |
 
 ---
 
@@ -62,7 +62,7 @@ Since 1947 some ==six crore== people have been moved or hurt by projects; about 
 
    ![Sketch: Illness by year](images/165_6.3A_6_illness_by_year.png)
 
-7. **From 1894 to 2013.** Clan society broke, *because* ==the law saw owners and not a people==. Sections 41, 42.
+7. **From 1894 to 2013.** Clan society broke, *because* ==the law saw owners and not a people==. Section 41(3), made firm in 2026.
 
    ![Sketch: 1894 and 2013](images/165_6.3A_3_law_1894_and_2013.png)
 
@@ -97,6 +97,7 @@ Since 1947 some ==six crore== people have been moved or hurt by projects; about 
 | 2010 | clearance refused | Saxena report |
 | ==2013== | 12 Gram Sabhas say no | order of 18 April |
 | 2016 | new plea fails | hill unmined |
+| 2023–26 | Sijimali, next hill | consent called forged |
 
 ## One frame for every question
 
@@ -113,6 +114,7 @@ Since 1947 some ==six crore== people have been moved or hurt by projects; about 
 
 - ==Moved:== Hirakud 280 villages · Sardar Sarovar 245 · Rihand and Singrauli · Rourkela · Kanha.
 - ==Refused:== Koel-Karo 2003 · Niyamgiri 2013 · Kalinganagar 2006 (firing).
+- ==New:== Supreme Court, 18 November 2026 (Sundargarh): consent under Section 41(3) is mandatory · Polavaram: 22,402 of 35,037 first-phase families moved.
 - ==Books:== Baviskar 1995 · Thukral 1992 · Padel and Das 2010.
 
 ---
