@@ -43,10 +43,10 @@ It began with ==William Jones== and the ==Asiatic Society (1784)==. After ==1857
 1. **The first questions.** India was seen through books, *because* ==judges needed Hindu law first==. Jones 1784.
 2. **Rule by counting.** The State became an ethnographer, *because* ==1857 showed how little it knew==.
 
+   ![Sketch: Wheel of rule and record](images/138_4A_1_wheel_of_rule_and_record.png)
+
+
    ![Sketch: Fear to file](images/138_4A_5_fear_to_file.png)
-
-
-   ![Sketch: Haimendorf’s road](images/138_4A_3_haimendorf_road.png)
 
 3. **The handbook men.** India was written as a dictionary, *because* ==each province wanted its own list==.
 4. **The North-East.** The best books came from there, *because* ==officers stayed long and ruled by custom==. Hutton, Mills.
