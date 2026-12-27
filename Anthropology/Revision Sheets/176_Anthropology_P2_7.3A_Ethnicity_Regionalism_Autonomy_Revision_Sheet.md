@@ -8,7 +8,7 @@
 
 ## In one breath
 
-==Ethnicity== is the sense of being a "we" by shared descent and culture, felt against a "they" (==Barth==, 1969: the ==boundary== makes the group). ==Regionalism== ties "we" to a place. ==Autonomy== asks for a say there: State, council, special Article. ==Ethno-nationalism== calls the "we" a nation. ==Pseudo-tribalism== wears the tribal name without the life. India answers with maps: Nagaland, Mizoram, Jharkhand, Bodoland, GTA. In 2026 it wrote a Frontier authority for eastern Nagaland, drafted Article 371K for Ladakh, and opened Gorkha talks. Each new line also makes a new "they".
+==Ethnicity== is the sense of being a "we" by shared descent and culture, felt against a "they" (==Barth==, 1969: the ==boundary== makes the group). ==Regionalism== ties "we" to a place. ==Autonomy== asks for a say there: State, council, special Article. ==Ethno-nationalism== calls the "we" a nation. ==Pseudo-tribalism== is a non-tribe's claim to be a tribe, for gain. India answers with maps: Nagaland, Mizoram, Jharkhand, Bodoland, GTA. In 2026 it wrote a Frontier authority for eastern Nagaland, drafted Article 371K for Ladakh, and opened Gorkha talks. Each new line also makes a new "they".
 
 **The chain:** 1 We → 2 Growing → 3 Worn → 4 Region → 5 Our say → 6 Nation → 7 Four cases → 8 Test → ! Where it breaks
 
@@ -37,7 +37,7 @@
 
 | | | | |
 |---|---|---|---|
-| **“We”** | **1 Ethnicity.** Belief in shared descent and culture; ==Barth 1969==: boundary. | **2 Three views.** ==Primordial== (Geertz), ==instrumental== (Cohen, Brass), ==constructed==. | **3 Pseudo.** Name without life; three uses; never brand a group. |
+| **“We”** | **1 Ethnicity.** Belief in shared descent and culture; ==Barth 1969==: boundary. | **2 Three views.** ==Primordial== (Geertz), ==instrumental== (Cohen, Brass), ==constructed==. | **3 Pseudo.** A non-tribe claims to be a tribe, for gain; ==de-Sanskritisation== (IGNOU). |
 | **“Here”** | **4 Regionalism.** Closeness plus neglect; Gurr 1970, Weiner 1978. | **5 Autonomy.** Self-rule inside: State, ==371A==, Sixth, GTA, PESA. | **6 Jharkhand.** ==1938==, 1950, 1955, ==2000==: tribal to regional. |
 | **“Nation”** | **7 Word.** ==Connor 1994==; Smith 1986; Anderson 1983; Baruah 1999. | **8 Why again?** World, phone, settlers, resource, elite, State. | **9 Mizo, Naga.** 1966 to ==1986==; 1929, 1946, 1997, 2015. |
 | **The map** | **10 Four.** Kashmir 370, 2019; Naga 371A; Bodo ==2003, 2020==; GTA ==2012==. | **11 2026.** FNTA 3 September; ==371K== 9 September; Gorkha panel 22 August. | **12 Test.** For, against neighbour, against Union. Four S. |
@@ -54,7 +54,7 @@
 
    ![Sketch: Nested “we”](images/176_7.3A_2_nested_we.png)
 
-3. **Worn, not lived.** Some take the name only, *because* ==the name now brings seats and jobs==. 2025.
+3. **Worn, not lived.** Some non-tribes claim the name, *because* ==it brings seats, forest and power==. 2025.
 
    ![Sketch: Real or worn](images/176_7.3A_5_real_or_worn.png)
 
@@ -126,7 +126,7 @@
 - **Autonomy and sovereignty:** Own rule within; own country
 - **BTR and GTA:** Sixth Schedule; State Act
 - **371A and 371K:** Nagaland, in force; Ladakh, only proposed
-- **Tribalism and pseudo-tribalism:** Lived; worn
+- **Tribalism and pseudo-tribalism:** Loyalty to one's tribe; a non-tribe's claim
 - **Geertz and Barth:** Ties felt as given; the line that is kept
 
 **Traps, with the truth:** Culture used to mark a line. · Most of it works inside India. · A State within it. · A proposal, December 2026.
