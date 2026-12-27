@@ -44,32 +44,32 @@ In the ==sixth century BCE== iron, rice, towns and coins made new rich men. The 
 
 1. **Why then?.** New faiths rose, *because* ==rich new men had low rank in the old rite==.
 
-   ![Sketch: The sangha door](images/134_3.4A_1_sangha_door.png)
+   ![Sketch: Iron to faith](images/134_3.4A_5_iron_to_faith.png)
 
 2. **Two teachings.** Both opened the path, *because* ==worth comes from conduct, not birth==.
+3. **Jains in society.** They became traders, *because* ==the plough kills small lives==. Sangave 1959.
 
    ![Sketch: Tenet, so](images/134_3.4A_3_tenet_so.png)
 
-3. **Jains in society.** They became traders, *because* ==the plough kills small lives==. Sangave 1959.
 4. **Varna and the Buddha.** Varna lived on, *because* ==he changed the monastery and not the marriage==. Aggañña.
 
    ![Sketch: The sangha door](images/134_3.4A_1_sangha_door.png)
 
-
-   ![Sketch: Monk and merchant road](images/134_3.4A_2_monk_and_merchant.png)
-
 5. **Women and the robe.** It was a door in a wall, *because* ==nuns had a path but not equal rank==. Therigatha.
 6. **Trade and art.** Monasteries grew on roads, *because* ==monks needed gifts and merchants needed rest and trust==.
 
-   ![Sketch: Tenet, so](images/134_3.4A_3_tenet_so.png)
+   ![Sketch: Monk and merchant road](images/134_3.4A_2_monk_and_merchant.png)
 
 7. **One left, one stayed.** Jainism lasted, *because* ==monk and layman met every day==.
 
-   ![Sketch: Iron to faith](images/134_3.4A_5_iron_to_faith.png)
+   ![Sketch: Fourfold sangha](images/134_3.4A_4_fourfold_sangha.png)
 
 8. **The return.** Buddhism came back, *because* ==Ambedkar needed an Indian faith without caste==. 1956.
 
    ![Sketch: Dignity and wealth](images/134_3.4A_6_dignity_and_wealth.png)
+
+
+   ![Sketch: Who has SC status](images/134_3.4A_7_sc_status_dates.png)
 
 
 **! Where it breaks (use for "critically"):** cause or fit · rich donors · late texts by monks · caste came back · land and war · ==faith or land first?==
