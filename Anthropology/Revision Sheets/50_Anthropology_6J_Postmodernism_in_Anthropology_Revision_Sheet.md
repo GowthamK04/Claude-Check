@@ -16,6 +16,14 @@
 | 2015 | Explain the basic features of 'Postmodernism' in Anthropology. | 20 | Features, with anthropologists |
 | 2012 | Post-modernism in anthropology (note). | 12 | Definition plus features |
 
+**Added 26 Dec: one 20-marker the table misses**
+
+| Year | Question | Marks | Go to |
+|---|---|---|---|
+| **2023** | Critically examine Arjun Appadurai's conceptualization of global cultural economy | **20** | §4A |
+
+So 2023, 2024 and 2025 each had a 20-marker from this area.
+
 **Adjacent stems that reward this material:**
 - 2026 — ethics in anthropological fieldwork (10M).
 - 2025 — multispecies, multi-sited and critical ethnography (10M).
@@ -86,6 +94,42 @@
 - **Marcus, "Ethnography in/of the World System: The Emergence of Multi-Sited Ethnography" (1995)** — follow the people, the thing, the metaphor, the conflict.
 - **Appadurai (1990; *Modernity at Large* 1996)** — five scapes of global flow.
 
+## 4A. Appadurai's global cultural economy (2023, 20M)
+
+Source: "Disjuncture and Difference in the Global Cultural Economy" (**1990**), expanded in *Modernity at Large* (**1996**).
+
+**Plain version:** the world is not simply becoming American. People, images, machines, money and ideas all move, but at different speeds and in different directions. Culture is made in the gaps between them.
+
+| Scape | What flows | Indian example |
+|---|---|---|
+| **Ethnoscape** | people: migrants, tourists, refugees | Gulf workers from Kerala |
+| **Mediascape** | images and media | Hindi films in Nigeria; K-dramas in the North-East |
+| **Technoscape** | technology | Bengaluru's IT services |
+| **Financescape** | money | remittances, stock markets |
+| **Ideoscape** | political ideas | democracy, rights, Ambedkarite groups abroad |
+
+**His main claims:**
+- **Homogenisation vs heterogenisation** is the central tension. Global things are **indigenised**: cricket became Indian.
+- **Disjuncture:** the flows do not line up, so there is no single centre and periphery.
+- **Imagination is a social practice:** ordinary people plan lives using images from elsewhere.
+- **Deterritorialisation:** groups live away from their homeland but still act on it, e.g. diaspora politics.
+- **The nation-state** is strained, because no state controls all five flows.
+
+**"Critically":**
+
+| Strength | Weakness |
+|---|---|
+| breaks the simple "Westernisation" story | power is underplayed: money and media are still concentrated in a few countries (Heyman and Campbell, 2009) |
+| gives weight to imagination and agency | many people cannot move at all; borders have hardened |
+| pushes method towards multi-sited fieldwork | the scapes overlap and are hard to measure |
+| treats culture as open, not bounded | newness is overstated: trade, empire and migration are old |
+
+**Update:** he later wrote *Fear of Small Numbers* (2006), on how globalisation can also produce violence against minorities.
+
+**Verdict:** the five scapes describe *how* culture moves better than they explain *who* controls the movement. Join them to political economy.
+
+![Five scapes that do not line up](images/6J_1_five_scapes.png)
+
 ## 5. The basic features (the 2015 question) — attach a name to each
 
 | # | Feature | Anthropologist |
@@ -116,6 +160,8 @@
 | Aim | Science of society | Evocation; critique |
 | Exemplar | *Argonauts* 1922; *The Nuer* 1940 | *Writing Culture* 1986 |
 
+![Realist and postmodern ethnography](images/6J_3_one_voice_many.png)
+
 ## 6. Derrida and deconstruction (the 2024 question)
 
 - **Jacques Derrida (1930–2004).**
@@ -135,6 +181,8 @@
   2. **Expose** the hierarchy (A > B).
   3. **Reverse** it — A depends on B (B ⊂ A).
   4. **Displace** it — the opposition is unstable (A ⇄ B).
+![Deconstruction in four steps](images/6J_2_deconstruction.png)
+
 - **Derrida on Lévi-Strauss — the line that lifts the answer:**
   - **1966:** structure needs a centre that is itself outside the structure's play. Deny the centre and there is only free play. The **engineer/bricoleur** contrast collapses, because all thought is bricolage.
   - **"The Violence of the Letter: From Lévi-Strauss to Rousseau"** (in *Of Grammatology*): Lévi-Strauss's Nambikwara "writing lesson" in *Tristes Tropiques* (1955) linked writing to domination. Derrida replies that this romanticises an innocent oral society, since violence and classification precede alphabetic writing ("arche-writing"). The result is ==**ethnocentrism in reverse**==.

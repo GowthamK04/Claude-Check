@@ -13,6 +13,8 @@
 |---|---|---|
 | 2026 | How would you find out that a particular disease/disorder is inherited and, if so, in which manner? | **20** |
 | 2024 | What is meant by karyotype? How does its analysis help in diagnosis of chromosomal aberrations in man? | **20** |
+| 2024 | Heritability and its estimation (note) | 10 |
+| 2022 | Pedigree analysis in genetic counselling (note) | 10 |
 | 2017 | Briefly describe the various methods used in the genetic study of man (shared with 9.1-B) | **20** |
 | 2013 | Twin method in human genetics (note) | 10 |
 | 2007 | Pedigree analysis (note) | — |
@@ -64,6 +66,29 @@ We cannot breed people the way Mendel bred peas. Human families are small, each 
 
 ---
 
+**Draw this (2017, 2022, 2026, 1.5 min):**
+
+![Sketch: Three pedigrees](images/9.1A_1_three_pedigrees.png)
+
+### Pedigree analysis in genetic counselling (2022)
+
+**In plain words:** the family tree is the counsellor's first test. It costs nothing and tells which laboratory test to order.
+
+==**What it does, in order:**==
+1. **Records three generations** — affected members, miscarriages, early deaths, cousin marriages.
+2. **Finds the pattern** — dominant, recessive or X-linked.
+3. **Spots carriers.** A woman with a haemophiliac father *must* be a carrier (an **obligate carrier**).
+4. **Gives the risk** of the next child being affected: recessive, both parents carriers = **1 in 4**; dominant, one parent affected = **1 in 2**; carrier mother, X-linked = **half her sons**.
+5. **Shows who else to test** — brothers, sisters, cousins (cascade testing).
+
+- *Example:* two healthy cousins have a child with thalassaemia major → recessive pattern → both are carriers → 1 in 4 risk each time → prenatal diagnosis offered.
+- **Limits:** small families, hidden or forgotten illness, doubtful paternity, new mutations. So it is confirmed by DNA or karyotype tests.
+- **In India:** stigma can make families hide affected relatives; knowing kinship and marriage rules helps the counsellor.
+
+> **Exam line:** "The pedigree turns a family's memory into a genetic risk." *(Counselling steps: **9.4d**.)*
+
+---
+
 ## 3. Twin studies
 
 🪝 *Two identical twins were separated at birth and both named Jim. Each married a Linda, then a Betty; one named his son James Alan, the other James Allan; both had a dog called Toy.* Much of this is coincidence — but it is a vivid version of the genes-versus-environment question.
@@ -82,6 +107,10 @@ We cannot breed people the way Mendel bred peas. Human families are small, each 
 - If MZ concordance is much higher than DZ, genes matter. If MZ concordance is still below 100%, environment matters too. (Schizophrenia shows both.)
 - ==**Heritability** (Holzinger): H = (C<sub>MZ</sub> − C<sub>DZ</sub>) ÷ (100 − C<sub>DZ</sub>).== It is the share of variation *in a population* that is due to genes.
 
+**Draw this (2013, 2017, 2024, 45 sec):**
+
+![Sketch: Two kinds of twins](images/9.1A_2_twins.png)
+
 **Diagnosing zygosity** (are the twins identical or fraternal?)
 - Opposite-sex twins must be fraternal.
 - For same-sex twins, look at the placenta and membranes at birth, physical features, blood groups and fingerprints — today, **DNA** settles it.
@@ -96,6 +125,37 @@ We cannot breed people the way Mendel bred peas. Human families are small, each 
 - Heritability describes a population, not how "genetic" one person is.
 
 > **Exam line:** "Comparing MZ and DZ concordance estimates heritability — but twin data show influence, not destiny."
+
+---
+
+## 3A. Heritability and its estimation (2024, 10 marks)
+
+**In plain words:** people differ in height. Heritability asks how much of that *difference between people* comes from their different genes.
+
+- ==**Definition:** the share of the total variation of a trait in a population that is due to genetic variation.== It runs from 0 to 1.
+- Total variation = genetic + environmental: **V<sub>P</sub> = V<sub>G</sub> + V<sub>E</sub>**
+
+| Kind | Formula | Counts |
+|---|---|---|
+| **Broad-sense (H²)** | V<sub>G</sub> ÷ V<sub>P</sub> | all genetic effects |
+| **Narrow-sense (h²)** | V<sub>A</sub> ÷ V<sub>P</sub> | only additive effects, the part passed predictably to children |
+
+==**How it is estimated:**==
+1. **Twins, yes/no traits — Holzinger** (formula above). *MZ 80%, DZ 30%: (80 − 30) ÷ (100 − 30) = **0.71**.*
+2. **Twins, measured traits — Falconer:** ==**h² = 2 (r<sub>MZ</sub> − r<sub>DZ</sub>)**==. *Correlations 0.8 and 0.5: 2 × 0.3 = **0.6**.*
+3. **Parents and children:** how closely children's values follow the average of their parents.
+4. **Adoption:** resemblance to birth parents.
+5. **DNA:** adding up the effects of many variants (GWAS). This usually gives less than twin studies: "missing heritability".
+
+- *Examples:* height is about 0.8 where living conditions are good; ABO blood group is wholly genetic; the language you speak is about 0.
+
+**Four cautions**
+- It describes a **population**, never one person.
+- It **changes with the environment**. 🪝 ***Turkheimer (2003):** among poor American families, shared home explained most of the variation in children's IQ; among rich families, genes did.*
+- **High does not mean fixed:** height is highly heritable, yet populations grow taller.
+- ==It **cannot** explain differences *between* groups or races.==
+
+> **Exam line:** "Heritability measures why people differ in one population, not how genetic a trait is."
 
 ---
 
@@ -131,6 +191,10 @@ We cannot breed people the way Mendel bred peas. Human families are small, each 
 5. **Stain** — Giemsa stain gives each chromosome its own light and dark **bands**.
 6. **Arrange** — the chromosomes are lined up in 23 pairs by size and centromere position, in groups A–G, with the sex chromosomes last.
 
+**Draw this (2024, 45 sec):**
+
+![Sketch: Six steps of a karyotype](images/9.1A_3_karyotype_steps.png)
+
 **What it diagnoses**
 
 | Syndrome | Karyotype | Key feature |
@@ -141,6 +205,10 @@ We cannot breed people the way Mendel bred peas. Human families are small, each 
 | **Klinefelter** | ==47,XXY== | Boys; infertile |
 | Cri-du-chat | Part of 5p deleted | Cat-like cry |
 | Philadelphia chromosome | Translocation between 9 and 22 | Leukaemia |
+
+**Draw this (2024. In the exam draw only pairs 20, 21, 22 and the sex pair, 45 sec):**
+
+![Sketch: Down syndrome karyotype](images/9.1A_4_down_karyotype.png)
 
 - **Uses:** birth defects, developmental delay, repeated miscarriage, infertility, cancer, and **prenatal diagnosis** (amniocentesis, chorionic villus sampling) followed by counselling.
 - **Limit:** it ==cannot see single-gene disorders== such as sickle-cell — those need the 9.1-B methods.
@@ -159,6 +227,19 @@ To show a disease is inherited, and how, work through these in order:
 4. **Adoptees** — does it follow the biological parents?
 5. **Karyotype** — is a whole chromosome involved?
 6. **Molecular tests** (9.1-B) — if not, find the gene.
+
+**With an example at each step (the 2026 stem asks for them):**
+
+| Step | Example |
+|---|---|
+| Family study | type 2 diabetes is commoner in patients' relatives |
+| Pedigree | haemophilia in Queen Victoria's descendants → X-linked recessive |
+| Twins | schizophrenia: MZ much higher than DZ, but below 100% → genes + environment |
+| Adoptees | Danish adoption studies |
+| Karyotype | Down syndrome → 47,+21 |
+| DNA test | sickle cell → one changed letter in the β-globin gene |
+
+**Three possible answers to "in which manner":** single-gene, chromosomal, or multifactorial.
 
 ==When all of these agree, heredity is proved.==
 
@@ -188,6 +269,7 @@ To show a disease is inherited, and how, work through these in order:
 2. The four pedigree patterns, with one clue each.
 3. MZ vs DZ twins, concordance and Holzinger's formula.
 4. The logic of the foster-child and co-twin methods.
+   - Added: pedigree in counselling (five steps); heritability: definition, two formulas, four cautions.
 5. The six steps of making a karyotype.
 
 **Story pegs — tell each in one line**

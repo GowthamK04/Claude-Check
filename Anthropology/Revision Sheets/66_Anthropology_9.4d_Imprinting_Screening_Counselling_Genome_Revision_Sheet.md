@@ -47,6 +47,10 @@ The key example is the same stretch of **chromosome 15** (15q11–q13):
 | ==**Prader–Willi**== | ==the **father's**== (or both copies came from the mother — uniparental disomy) | floppy as a baby, then constant hunger and obesity, short stature, mild intellectual disability |
 | ==**Angelman**== | ==the **mother's**== (or both copies came from the father) | severe intellectual disability, no speech, seizures, an unusually happy manner |
 
+**Draw this (2022, 1 min):**
+
+![Sketch: Imprinting on chromosome 15](images/9.4d_1_imprinting_chr15.png)
+
 Other imprinting disorders: **Beckwith–Wiedemann** (overgrowth) and **Silver–Russell** (restricted growth).
 
 ## 2. Genetic screening (2016)
@@ -72,6 +76,15 @@ Other imprinting disorders: **Beckwith–Wiedemann** (overgrowth) and **Silver�
 - **Sickle Cell Mission (2023)** — aims to screen about 7 crore people.
 - Many states run thalassaemia screening.
 - Because many communities marry within the group (9.3-B, 9.3-C), screening works best when it targets specific communities.
+
+**Significance of screening *and* counselling (2016, 15 marks):**
+- **Early treatment:** a PKU baby on a special diet avoids intellectual disability.
+- **Informed choice:** carrier couples know the risk before a pregnancy.
+- **Fewer affected births:** Cyprus.
+- **Relief:** many worried families learn their risk is low.
+- **Health planning:** shows where thalassaemia and sickle cell services are needed.
+- ==**They need each other:** screening without counselling causes fear and stigma; counselling without screening reaches families only after the first affected child.==
+- **Caution:** forced premarital testing, broken engagements, sex selection.
 
 ## 3. Genetic counselling — the anchor topic (asked 7 times)
 
@@ -100,6 +113,10 @@ Other imprinting disorders: **Beckwith–Wiedemann** (overgrowth) and **Silver�
 6. **Options** — prenatal diagnosis or PGD, donor egg or sperm, adoption, treatment, or accepting the risk.
 7. **Decide** — the family decides, by their own values, without pressure.
 8. **Follow-up** — emotional support, and cascade testing of relatives.
+
+**Draw this (2014, 2016, 2024, 1 min):**
+
+![Sketch: Eight counselling steps](images/9.4d_2_counselling_steps.png)
 
 **Principles:**
 - ==**non-directive**== — the counsellor informs, never decides for the family
@@ -134,6 +151,23 @@ Three approaches:
 - **Linkage mapping** — genes that lie close together are inherited together. Distance is measured in centimorgans. The first map was made by Sturtevant in 1913.
 - **Physical mapping** — FISH, sequencing.
 - ==**Association mapping** — **GWAS** (genome-wide association studies), asked in 2025.==
+
+### GWAS and health (2025, 15 marks)
+
+**In plain words:** take thousands of patients and thousands of healthy people, compare about a million spots in their DNA, and see which spellings are commoner in the patients.
+
+- ==**First success (2005):** age-related macular degeneration, an eye disease, was tied to the complement factor H gene== — which pointed to the immune system, a cause nobody expected.
+
+**Draw this (2025, 45 sec):**
+
+![Sketch: GWAS peaks](images/9.4d_3_gwas_peaks.png)
+
+- **What it gave us:** new disease mechanisms · proof that common diseases are polygenic · **polygenic risk scores** · new drug targets · links between diseases.
+- ==**Limits:** association is not cause · each variant adds a tiny risk · "missing heritability" · **most participants have been of European ancestry**, so scores work less well for Indians · environment left out.==
+- **India:** Genome India helps fill the gap; endogamous communities are useful for finding variants.
+- **Judgement:** it advanced *understanding* more than *treatment*.
+
+*The full notes on GWAS and its five limits are in **9.8**.*
 
 **Why it matters:** once a gene is located, it leads to diagnostic tests, carrier detection and therapies (Huntington's, cystic fibrosis 1989, DMD).
 

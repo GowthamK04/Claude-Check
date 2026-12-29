@@ -135,3 +135,10 @@
 **Draw:** the staircase with a thin factory step · one hundred adults: 32 own work, 13 salary, 12 daily wage, 2 looking, 41 not looking · the four Codes.
 
 *Numbers as of 23 December 2026. Sources, and what was not checked, are on page 17 of the packet. Page 16 has the marking lists, so keep it shut until you have written.*
+
+## Current affairs patches
+
+### Added 27 Dec 2026
+
+- **Add (VB-G RAM G):** works pause for 60 days in the peak farm season. NREGA Sangharsh Morcha put actual work at about 25 days (December 2026); the Ministry disputes this.
+- **Drought relief:** 50 extra days, so 175 in 2026–27, in notified areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra.

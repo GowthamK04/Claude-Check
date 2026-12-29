@@ -181,3 +181,9 @@ For tribes the forest is ==food, purse, medicine and god==. The Acts of ==1865, 
 **Links:** **6.1-C:** shifting cultivation. **6.2-A:** land alienation. **6.3-A:** Niyamgiri. **7.3-B:** forest movements. **9.1:** PESA. **1.3:** ethno-ecology. **Paper I, 6, 12:** resources; ecology. **GS II, III.**
 
 *The sketches sit in the `images` folder next to this file. Keep the two together.*
+
+## Current affairs patches
+
+### Added 27 Dec 2026
+
+- **Add (Chhattisgarh, December 2026):** forest land was diverted before forest rights were settled. Scheduled Tribes are 30.6% of the State (2011). Demand: independent appellate bodies for Gram Sabhas.

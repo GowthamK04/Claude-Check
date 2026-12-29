@@ -157,3 +157,11 @@ People learned to ==grow food==, so they could ==stay==. But each region grew wh
 **Links:** 1.1-B Mesolithic · 1.1-D Harappan · 1.1-E Iron Age and Ganga plain · 1.3 Ethno-archaeology · 6.1-B tribes · Paper I, 1.8(b)
 
 *The sketches sit in the `images` folder next to this file. Keep the two together.*
+
+## Current affairs patches
+
+### Added 27 Dec 2026
+
+- **Add (Malaiyadipatti, Tenkasi, Tamil Nadu):** two Iron Age skeletons, about 3,000 years old, found with black-and-red ware.
+- **Terms:** a **primary** burial places the body directly in the ground; a **secondary** or urn burial holds remains moved later. **Semi-flexed** means the knees are partly bent.
+- **Pair with:** Adichanallur (urns) and Keeladi (580 BCE).

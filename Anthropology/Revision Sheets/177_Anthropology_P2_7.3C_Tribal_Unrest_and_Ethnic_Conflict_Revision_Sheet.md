@@ -176,3 +176,9 @@
 **Links:** **7.3-A:** ethnicity, autonomy. **7.3-B:** movements. **6.2-A, 6.3-A:** land, mines. **7.1-C:** consent, councils. **8.2:** tribe and nation. **GS III:** internal security.
 
 *The sketches sit in the `images` folder next to this file. Keep the two together.*
+
+## Current affairs patches
+
+### Added 27 Dec 2026
+
+- **Add (Chhattisgarh, December 2026):** the A.K. Patnaik committee recorded anti-Maoist policing sweeping up peaceful protesters.

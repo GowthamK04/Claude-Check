@@ -320,3 +320,12 @@
 18. DPSP: Gandhian vs liberal list; what the 42nd, 44th, 86th and 97th added.
 19. Fundamental Duties: committee, 8 → 10 → 11.
 20. All seven 2023–26 changes.
+
+## Current affairs patches
+
+### Added 27 Dec 2026
+
+- **Correct (section 9):** the latest enacted amendment is now the **107th (2026)**, not the 106th. It began as the 132nd Amendment Bill.
+- **Add:** Lok Sabha ceiling 850; one-third of seats, including one-third of SC/ST seats, for women by rotation; State shares tied to the 1971 Census until 2051.
+- **Add (Fundamental Rights, OCI):** Art. 19 is not available to foreigners, but Arts. 14, 21 and the Art. 226 writ remedy are. OCI holders get only the parity notified under s. 7B of the Citizenship Act, 1955, never political rights.
+- **Example:** the Immigration and Foreigners (Second Amendment) Order, 2026 bars foreign nationals and OCI holders from protests against the State or its development projects.

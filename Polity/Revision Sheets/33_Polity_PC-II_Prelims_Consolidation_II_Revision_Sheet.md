@@ -297,3 +297,9 @@
 15. Five doctrines with their anchor cases; which applies only to pre-1950 laws.
 16. Four comparisons: sovereignty, secularism, pardon, executive.
 17. Language, services, cooperatives, special provisions: one line each.
+
+## Current affairs patches
+
+### Added 27 Dec 2026
+
+- **Add (special provisions):** **371I Goa**, inserted by the 56th Amendment, 1987, with statehood. A December 2026 demand seeks to widen it to protect land ownership and Goan culture.

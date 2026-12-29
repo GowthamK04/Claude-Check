@@ -140,3 +140,10 @@
 - **Bathtub slosh** — El Niño.
 - **2026 monsoon at 87%** under a strong El Niño.
 - **Chasoti 2025** — was it really a cloudburst?
+
+## Current affairs patches
+
+### Added 27 Dec 2026
+
+- **Add (ENSO numbers):** El Niño recurs every **2–7 years** and lasts **9–12 months**.
+- **2026–27 event:** the strongest since records began in 1950; the WMO expects it to peak around January 2027.

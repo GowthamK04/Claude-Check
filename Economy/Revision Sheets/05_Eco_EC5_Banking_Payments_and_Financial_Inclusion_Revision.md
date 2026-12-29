@@ -156,3 +156,11 @@
 The four stairs · two ways to pay ₹500 · the bank’s two columns.
 
 *Numbers as of 23 December 2026. Sources, and what was not checked, are on page 18 of the packet. That page also has the marking lists, so keep it shut until you have written the timed answers.*
+
+## Current affairs patches
+
+### Added 27 Dec 2026
+
+- **Add (Banking Corporate Governance Reforms Bill, 2026; before the Standing Committee on Finance):** foreign investment ceiling in public sector banks **20% → 49%**, with government control retained. The 10% ceiling on voting rights stays. Any stake or voting rights of 5% or more still needs prior RBI approval.
+- **Boards:** at least one woman independent director; Workmen Director and Officer Director posts abolished; SBI local boards removed.
+- **Anchor:** bank nationalisation Acts of 1970 and 1980; P.J. Nayak Committee, 2014.

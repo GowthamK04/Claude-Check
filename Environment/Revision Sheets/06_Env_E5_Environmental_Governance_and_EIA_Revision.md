@@ -116,3 +116,10 @@
 - **The court gave the right; the Acts gave the bodies.**
 - **Three judgments in fourteen months** — Vanashakti.
 - **From jail to audit** — the 2023–26 reform arc.
+
+## Current affairs patches
+
+### Added 27 Dec 2026
+
+- **Add (WPA 1972, who chairs what):** National Board for Wildlife (s. 5A): **Prime Minister**. Its Standing Committee: **Environment Minister**. NTCA sits under s. 38L.
+- **Data:** the Standing Committee recommended over 97% of 2,855 proposals between 2014 and 2026. It has asked NTCA to frame guidelines on mobile towers in tiger reserves.

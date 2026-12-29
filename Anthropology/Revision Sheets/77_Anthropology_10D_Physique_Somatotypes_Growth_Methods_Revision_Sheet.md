@@ -29,6 +29,18 @@
 
 ---
 
+**Added 26 Dec: three questions the table misses**
+
+| Year | Question | Marks | Go to |
+|---|---|---|---|
+| **2026** | What is meant by a somatotype? Discuss the Heath-Carter method, giving its advantages over Sheldon's. How can somatotyping be applied in sports sciences? | **20** | §2, §2A, §2B |
+| **2023** | What is the mixed-longitudinal method of studying human growth? Its merits and demerits | 15 | §3A |
+| **2022** | Why did Heath and Carter use anthropometric measurements instead of photographs? Elaborate their method | **20** | §2A |
+
+Heath–Carter has now had **three** 20-markers (2015, 2022, 2026). The two 2017 questions were 15 marks each.
+
+---
+
 ## 1. Physique and Sheldon (2011, 2017)
 
 🪝 *From the 1940s, for about 30 years, **Ivy League freshmen** were photographed nude for "posture" — **Sheldon** was rating their somatotypes.*
@@ -91,6 +103,36 @@
 
 > ==**Line:** Sheldon described a fixed type; Heath and Carter describe a present shape.==
 
+## 2A. Why measurements instead of photographs? (2022, 20M)
+
+| Problem with Sheldon's photographs | What measuring fixes |
+|---|---|
+| rating by eye: two raters may differ | callipers and tape give repeatable numbers |
+| shows the outline, not what is under the skin | skinfolds show **fat**, breadths show **bone**, corrected girths show **muscle** |
+| needs a nude photo, studio and trained rater | light clothing, cheap tools, works in the field |
+| privacy and consent, especially for women and children | easier to accept in any culture |
+| tied to a fixed genotype and a 7-point ceiling | records the **present** body on an open scale, so change can be tracked |
+
+**Be fair:** Heath and Carter also kept a photoscopic rating. The fullest method uses **both**, but the anthropometric one is used most because it is practical.
+
+**Limits of Heath–Carter:** needs a trained measurer; skinfolds are less reliable in very fat people; three numbers say nothing about limb proportions or fitness.
+
+![What each Heath–Carter component is measured from](images/10D_3_heath_carter_sources.png)
+
+## 2B. Somatotyping in sports science (2026)
+
+| Use | Example |
+|---|---|
+| **Talent spotting** | elite male gymnasts are strongly mesomorphic: about 1.7–6.3–1.6 in Italian seniors |
+| **Matching body to event or position** | throwers: heavy, endo-mesomorphic; marathon runners: lean, ecto-mesomorphic |
+| **Checking training** | repeat the somatotype each season; less fat and more muscle moves the point on the chart |
+| **Growth of young athletes** | body shape shifts at puberty, so do not reject a child too early |
+| **Health** | flags unhealthy leanness or excess fat |
+
+**Caution line:** a somatotype shows suitability, not success. Skill, training, fitness and opportunity decide the rest.
+
+![Somatochart with approximate places of athletes](images/10D_1_somatochart.png)
+
 ## 3. Methods of studying growth (1997–2019)
 
 | | ==**Cross-sectional**== | ==**Longitudinal**== | ==**Mixed-longitudinal**== |
@@ -106,6 +148,25 @@
 - dental age · Tanner stages · body composition · background data (diet, illness, socio-economic status)
 
 > ==**Line:** cross-sectional studies tell us how big children are; longitudinal studies tell us how they grow.==
+
+![Cross-sectional, longitudinal and mixed designs](images/10D_2_three_methods.png)
+
+## 3A. The mixed-longitudinal method in full (2023, 15M)
+
+- **Definition:** several age-groups are each followed for a few years, and their overlapping ages are joined into one growth curve.
+- **Also called** the accelerated longitudinal design (**Bell, 1953**).
+- **Real study:** the **Nijmegen Growth Study**, Netherlands: several cohorts, each followed for about 5 years.
+- **Worked example:** groups aged 5, 9 and 13, each followed for 4 years, cover ages 5 to 17 in 4 years instead of 12.
+
+| Merits | Demerits |
+|---|---|
+| much faster than a full longitudinal study | no single child is seen from start to finish |
+| gives size norms **and** individual velocity | joining the groups assumes they grow alike |
+| fewer drop-outs, because each child stays a short time | groups born in different years may differ (cohort effect) |
+| overlap lets you **test** for cohort differences | statistics are complex; needs a large staff |
+| cheaper than following one group for years | costlier than a one-time survey |
+
+**When to use it:** when a country needs growth curves for adolescence quickly.
 
 ## 4. Norms and growth curves (1998, 1999)
 

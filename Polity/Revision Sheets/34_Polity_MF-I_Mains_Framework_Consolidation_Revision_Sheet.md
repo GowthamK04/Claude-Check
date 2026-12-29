@@ -426,3 +426,12 @@
 - Name twelve committees with their year and what each is cited for.
 
 **Scoring rubric (out of 10):** structure 2 · demand coverage 2 · evidence 2 · reform specificity 2 · judgement 1 · presentation 1.
+
+## Current affairs patches
+
+### Added 27 Dec 2026
+
+- **Correct (section 3; question 17):** "the 106th waits for the census and delimitation" is out of date. The **Constitution (107th Amendment) Act, 2026** removed the census condition. The 131st Bill did fail; the 132nd Bill became the 107th Act.
+- **Add (delimitation, T2):** Lok Sabha seats rise by 50% in every State (ceiling 850), and State shares stay tied to the 1971 Census until 2051. For: protects States that controlled population. Against: unequal vote value across States.
+- **Add (Parliament sessions, Art. 85):** the Lok Sabha averaged about 70 sittings a year over the last decade. Five sessions between 2014 and 2024 were called with under 15 days' notice. Reform: a fixed calendar of 100–120 sitting days.
+- **Add (Seventh Schedule, T2):** the Bombay High Court struck down Maharashtra's 2014 amendments letting homeopaths prescribe allopathy after a one-year course. In pith and substance the State was fixing medical qualifications: Union List Entry 66, not State List Entry 6 (public health) or Concurrent List Entry 25 (education).

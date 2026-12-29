@@ -64,6 +64,24 @@
 - ==**Codominance** — both alleles show fully== (blood group AB).
 - **Multiple alleles** — more than two versions in a population (A, B, O).
 
+### Single-gene mutation disorders (2024, 10 marks)
+
+**In plain words:** one spelling mistake in one gene is enough to cause disease.
+
+| Type of mistake | What happens | Disorder |
+|---|---|---|
+| ==**One letter changed** (missense)== | one amino acid is swapped | ==**sickle cell:** glutamic acid → valine at position 6 of β-globin==; achondroplasia (FGFR3) |
+| **Early stop or splicing fault** | little or no protein | β-thalassaemia |
+| **Small deletion** | an amino acid is missing | cystic fibrosis (ΔF508) |
+| **Large deletion** | protein lost | Duchenne muscular dystrophy |
+| ==**Repeat expansion**== | a CAG stretch grows too long | ==Huntington's== |
+
+- **Lost enzymes** ("inborn errors of metabolism", Garrod): PKU, albinism, alkaptonuria, Tay–Sachs.
+- **Features:** follow family ratios · individually rare, together common · can be new mutations (most achondroplasia) · tested by DNA, **not** by karyotype.
+- **Note plan:** definition → table (3–4 rows) → inheritance patterns → India: thalassaemia, sickle cell mission → counselling.
+
+---
+
 ## 3. Lethal and sub-lethal genes
 
 🪝 *Cuénot (1905) crossed yellow mice with yellow mice and got **2 yellow : 1 grey**, not 3:1. The YY quarter died in the womb.* ==A **2:1 ratio** is the signature of a recessive lethal.==
@@ -75,6 +93,10 @@
 | **Sub-vital** | slightly lower fitness | — |
 | **Vital** | normal | — |
 | **Conditional** | harmful only in certain conditions | G6PD deficiency + fava beans or some antimalarials |
+
+**Draw this (2016, 2018, 2024, 1 min):**
+
+![Sketch: Two ratios](images/9.2_1_two_ratios.png)
 
 - **Dominant lethals** vanish within a generation, unless they act late — like **Huntington's**, which strikes after people have had children.
 - "Lethal" depends partly on medicine: transfusions make thalassaemia manageable.
@@ -90,10 +112,25 @@
 
 - **Two-gene model:** a child can get 0 to 4 "dark" alleles, giving five shades in a ==1 : 4 : 6 : 4 : 1== ratio. Add more genes and the steps blur into a smooth curve.
 - ==**Fisher (1918):** many Mendelian genes acting together produce continuous variation.== This ended the quarrel between the Mendelians and those who studied continuous traits.
+
+**Draw this (2023, 2025, 45 sec):**
+
+![Sketch: One gene to many](images/9.2_2_one_gene_to_many.png)
+
 - ==**Multifactorial:** genes plus environment (diet, lifestyle, conditions in the womb) set a "liability"; disease appears only past a **threshold**.==
   - Examples: type 2 diabetes, hypertension, cleft lip, heart disease.
   - Such conditions run in families but without neat ratios; relatives are at higher risk; lifestyle changes the risk.
+
+**Draw this (2024, 45 sec):**
+
+![Sketch: The threshold](images/9.2_3_threshold.png)
+
 - 🪝 *More than ten thousand DNA variants are linked to height, yet Indians have grown several centimetres taller in a few generations.* That is the environment acting on the same genes.
+
+**Two worked examples for the 2024 question:**
+- ==**Neural tube defects** (spina bifida):== many genes + low **folic acid** in the mother. Folic acid before conception prevents many cases: proof that the environment half is real.
+- ==**Type 2 diabetes in Indians:**== many risk genes + the "thin-fat" body from poor growth in the womb (Yajnik) + new diets and sitting.
+- **Risk rises** with a closer relative, more affected relatives, or a more severe case. Single-gene risk does not shift like this.
 
 | | Monogenic | Polygenic / multifactorial |
 |---|---|---|
@@ -113,6 +150,19 @@
 - **Linkage** — genes close together travel together.
 - **Polygenic / multifactorial** — no simple ratios.
 - **Anticipation** — repeated DNA stretches grow each generation, so the disease starts earlier (Huntington's, fragile X).
+
+**Mendelian vs non-Mendelian traits (2025, 10 marks)**
+
+| | Mendelian | Non-Mendelian |
+|---|---|---|
+| Control | one gene in the nucleus | many genes, mitochondria, imprinting, repeats |
+| Ratios | predictable (3:1, 1:1) | none, or unusual |
+| Variation | clear classes | often continuous |
+| Parent's sex | matters only for X- and Y-linked genes | can decide the outcome (mitochondrial, imprinted) |
+| Environment | small role | often large |
+| Examples | albinism, ABO, haemophilia, PTC tasting (roughly) | height, skin colour, diabetes, LHON, Prader–Willi |
+
+==**Close with:** the difference is one of pattern, not of substance; polygenic traits are built from genes that each obey Mendel (Fisher).==
 
 **What blurs even single-gene patterns**
 - **Penetrance** — not every carrier shows the trait.
