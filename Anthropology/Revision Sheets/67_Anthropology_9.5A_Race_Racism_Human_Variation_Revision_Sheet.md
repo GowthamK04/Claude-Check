@@ -11,6 +11,7 @@
 
 | Year | Question | Marks |
 |---|---|---|
+| **2023** | Race and Ethnicity (note) → **§6A** *(added 30 Dec)* | 10 |
 | 2021 | Is race a valid and biologically meaningful concept? (note) | 10 |
 | 2020 | Racism and eugenics (note) | 10 |
 | 2018 | "Race is a myth" — its present-day relevance (note) | 10 |
@@ -118,6 +119,21 @@
 | Assumes | a few discrete groups | continuous variation |
 | Boundaries | sharp | none — clines |
 | Used for | classification and hierarchy | medicine, history, forensics |
+
+## 6A. Race and ethnicity (2023, 10 marks) — added 30 Dec
+
+| | Race | Ethnicity |
+|---|---|---|
+| Claims to rest on | The body | Shared culture, language, descent story |
+| Usually | Put on people by others | Claimed by the group itself |
+| Can it change? | Treated as fixed | Yes, with place and politics |
+| Name | **Ashley Montagu**, 1942: race as a dangerous myth | **Fredrik Barth**, 1969: what matters is the **boundary**, not the culture inside it |
+
+- **They overlap:** both are social, and both can be used to rank people. "Ethnic" sometimes becomes a polite word for "race".
+- **India:** Naga and Tamil are ethnic identities, not races.
+- **Close:** race has no sound biological basis, but racism is real; ethnicity is about belonging and drawing a line.
+
+---
 
 ## 7. The four names to know
 

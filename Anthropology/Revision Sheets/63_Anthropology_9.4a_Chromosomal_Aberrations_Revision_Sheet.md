@@ -14,8 +14,8 @@
 | Year | Question | Marks |
 |---|---|---|
 | 2026 | Numerical aberrations in autosomes and sex chromosomes — their effects, with examples | 15 |
-| 2024 | What is a karyotype? How does its analysis help diagnose chromosomal aberrations? | — |
-| 2023 | Causes of structural abnormalities of chromosomes, with examples | — |
+| 2024 | What is a karyotype? How does its analysis help diagnose chromosomal aberrations? | **20** |
+| 2023 | Causes of structural abnormalities of chromosomes, with examples | 15 |
 | 2021 | "Chromosomal aberrations can play havoc with the human body and mind." Explain | 15 |
 | 2018 | Mechanism of structural anomalies of autosomes, with diagrams | **20** |
 | 2015 | Chromosomal aberrations in man, with examples | 15 |
@@ -77,6 +77,10 @@ Steps in making one:
 - If a pair **fails to separate** — ==**non-disjunction**== — one gamete gets 24 chromosomes (both copies) and another gets 22 (neither).
 - When a normal gamete (23) fertilises them, the result is ==**47 (trisomy)** or **45 (monosomy)**.==
 
+**Draw this (2026, 2015, 45 sec):**
+
+![One pair fails to separate](images/9.4a_1_non_disjunction.png)
+
 **Two kinds:**
 - **Polyploidy** — whole extra sets (69 or 92 chromosomes). Lethal before birth.
 - **Aneuploidy** — one chromosome extra or missing:
@@ -117,6 +121,10 @@ Steps in making one:
 | **Reciprocal translocation** | two chromosomes swap pieces | ==Philadelphia t(9;22)== |
 | **Robertsonian translocation** | two acrocentric chromosomes fuse at the centromere | ==familial Down syndrome t(14;21) — inherited, not linked to mother's age== |
 | **Ring / isochromosome** | the ends join into a ring / one arm is doubled | i(Xq) in some Turner cases |
+
+**Draw this (2018, 2023, 60 sec):**
+
+![Structural types](images/9.4a_2_structural_types.png)
 
 ==A **balanced** rearrangement loses nothing, so the carrier is healthy — but their children can inherit an unbalanced set.==
 

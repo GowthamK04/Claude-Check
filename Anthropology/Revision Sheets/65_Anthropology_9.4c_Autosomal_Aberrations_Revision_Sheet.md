@@ -28,7 +28,7 @@
 
 - **Gene dosage:** an extra chromosome means a 50% overdose of every gene on it — hundreds of genes at once.
 - When this happens with a large chromosome, the embryo is lost. About half of all early miscarriages are chromosomal.
-- ==**Only trisomies 13, 18 and 21 reach birth** — these are the smallest autosomes, carrying the fewest genes.== Missing a whole autosome (monosomy) is always lethal.
+- ==**Only trisomies 13, 18 and 21 reach birth** — these carry the fewest genes. *(Corrected 30 Dec: only 21 is among the smallest; 13 is mid-sized but gene-poor.)*== Missing a whole autosome (monosomy) is always lethal.
 - ==**Rule: the fewer genes on the extra chromosome, the milder the syndrome.**== Chromosome 21 has the fewest genes, which is why people with Down syndrome can live long lives.
 
 ## 2. Down syndrome — trisomy 21 (2015)

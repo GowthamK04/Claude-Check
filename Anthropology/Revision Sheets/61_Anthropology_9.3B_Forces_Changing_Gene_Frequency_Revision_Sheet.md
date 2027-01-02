@@ -13,12 +13,14 @@
 |---|---|---|
 | 2020 | Genetic drift (note) | 10 |
 | 2019 | Implications of mutation in evolution (note) | 10 |
+| **2021** | Explain the genetic mechanisms of micro and macro evolution → **§7A** *(added 30 Dec)* | 15 |
+| **2018** | Explain the mechanisms of human variation in gene frequencies → the full set, §1 to §7 *(added 30 Dec)* | **20** |
 | 2014 | Discuss the factors affecting gene frequencies among human populations | **20** |
 | 2003 | Describe the major causes of change in gene frequency of a population | — |
 | 1998 | Mutation (note) | — |
 
 - **Shared:** 2008 — Hardy–Weinberg, plus the factors that produce and redistribute variation (counted in 9.3-A).
-- **Due again:** the big "factors" question (2003, 2008, 2014).
+- **The big "factors" question** came in 2003, 2008, 2014 and **2018**.
 
 ---
 
@@ -31,6 +33,10 @@ Hardy–Weinberg (9.3-A) says a gene pool stays the same unless something acts o
 - **One is a condition, not a force:** **isolation**. It blocks gene flow, which lets drift and selection work on each group separately.
 
 > **Line:** ==mutation creates · migration mixes · drift and isolation divide · selection directs · inbreeding re-pairs.==
+
+**Draw this (2018, 2014, 45 sec):**
+
+![Forces acting on the gene pool](images/9.3B_1_forces.png)
 
 ## 2. Mutation — the only source of new variation
 
@@ -91,6 +97,20 @@ Hardy–Weinberg (9.3-A) says a gene pool stays the same unless something acts o
 - Relatives share alleles, so their child may receive two copies from the same ancestor. The result is **more homozygotes**, which exposes hidden recessives.
 - ==Inbreeding **does not change allele frequency**== (see 9.3-C).
 
+## 7A. Micro and macro evolution (2021, 15 marks) — added 30 Dec
+
+| | Micro | Macro |
+|---|---|---|
+| What changes | Gene frequencies **within** a species | New species and larger groups appear |
+| Time | Generations | Usually very long |
+| Mechanisms | Mutation, drift, gene flow, selection | Isolation → separate change → **new species**; changes in genes that control growth |
+| Human example | Sickle-cell gene in malaria areas; adult milk digestion | Two ape chromosomes joined to make human **chromosome 2** |
+
+- **Names:** **Dobzhansky** (1937): the small forces, given time and isolation, make the large change. **Gould and Eldredge** (1972): long stillness, then quick change (*punctuated equilibrium*).
+- **Close:** micro is the step, macro is the journey; the debate is whether steps alone explain the whole road.
+
+---
+
 ## 8. Comparisons
 
 | | Drift | Selection |
@@ -139,7 +159,7 @@ Hardy–Weinberg (9.3-A) says a gene pool stays the same unless something acts o
 
 **Draw**
 
-7. The six-force table (Fig. 1).
+7. The gene pool with its forces.
 8. The drift lines for a small vs a large population.
 
 **Outline**

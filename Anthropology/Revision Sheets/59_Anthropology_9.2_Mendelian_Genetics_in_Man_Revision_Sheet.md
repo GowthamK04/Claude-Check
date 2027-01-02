@@ -170,7 +170,7 @@
 - **Epistasis** — one gene masks another.
 - **Pleiotropy** — one gene has many effects (the sickle-cell gene affects blood, spleen, joints and malaria resistance).
 
-**Uses of Mendel in man:** carrier detection, genetic counselling, cousin-marriage risk (9.3-B), screening programmes, and blood groups as population markers (9.6).
+**Uses of Mendel in man:** carrier detection, genetic counselling, cousin-marriage risk (9.3-C), screening programmes, and blood groups as population markers (9.6).
 
 > **Verdict:** ==Mendel explains the **units** of heredity; most human variation comes from many units acting together, with the environment.==
 
@@ -218,6 +218,6 @@
 ## Linkages
 - **9.1-A** — pedigree and twin methods.
 - **9.3-A** — sickle-cell as a balanced polymorphism.
-- **9.3-B** — consanguinity and genetic load.
+- **9.3-C** — consanguinity and genetic load.
 - **9.4** — chromosomal disorders and counselling.
 - **9.6** — ABO and Rh as markers.

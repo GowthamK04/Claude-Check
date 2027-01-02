@@ -1,349 +1,232 @@
 # 6-J — Postmodernism in Anthropology
-### Revision sheet · UPSC Anthropology Paper I · everything here is to be memorised
+*Revision sheet, rewritten 29 Dec 2026. The long version is in `full_versions`.*
 
-**Exact syllabus wording:** *"Anthropological theories: … (j) Post-modernism in anthropology."*
+**In one breath:** a wedding album looks like the truth, but someone chose the angle, and the cook is not in it. Postmodernists say every book about a people is like that. Who took the picture? Who is missing?
 
-> **How to use this.** This is the sole revision source for 6-J. Read it in 20 minutes, then do the drill with the sheet closed. Mains Value **High**: 4 askings, 72 marks, and 20-markers in both 2024 and 2025.
+**Opening line for any answer:** *Postmodern anthropology is less a new theory of culture than a new theory of how we write about culture: it asks who has the authority to describe others, and how.*
 
----
-
-## 0. PYQs asked
-
-| Year | Question | Marks | Demand |
-|---|---|---|---|
-| 2025 | How the theories of postmodernism are relevant in promoting social justice and empowerment of marginalised communities? (Q8a) | 20 | Application: uses, limits |
-| 2024 | Critically explain the notion of 'deconstruction' in the light of the postmodern works of Jacques Derrida. | 20 | One thinker, critically |
-| 2015 | Explain the basic features of 'Postmodernism' in Anthropology. | 20 | Features, with anthropologists |
-| 2012 | Post-modernism in anthropology (note). | 12 | Definition plus features |
-
-**Added 26 Dec: one 20-marker the table misses**
+## 0. Questions asked
 
 | Year | Question | Marks | Go to |
 |---|---|---|---|
-| **2023** | Critically examine Arjun Appadurai's conceptualization of global cultural economy | **20** | §4A |
+| 2025 | Postmodernism, social justice and marginalised communities | 20 | §7 |
+| 2024 | Deconstruction in the works of Derrida | 20 | §5 |
+| 2023 | Appadurai's global cultural economy | 20 | §6 |
+| 2020 | How interpretation and presentation of data changed, classical to contemporary | 15 | §4 |
+| 2015 | Basic features of postmodernism in anthropology | 20 | §3 |
 
-So 2023, 2024 and 2025 each had a 20-marker from this area.
-
-**Adjacent stems that reward this material:**
-- 2026 — ethics in anthropological fieldwork (10M).
-- 2025 — multispecies, multi-sited and critical ethnography (10M).
-- 2025 — drawbacks of assuming culture as an "integrated-closed system" (15M).
-- 2024 — contemporary challenges in fieldwork (15M).
-- 2024 Paper II — deconstruct the colonial history of Indian anthropology (15M).
-- 2020 — how interpretation and presentation of data changed from classical to contemporary writings (15M). This is almost *Writing Culture* verbatim.
-- 2020 — experiential ethnography (10M).
-- 2016 Paper II — tribe as a colonial construct (10M).
-
-**Trend reading:** the stems are moving from "describe it" (2012, 2015) to "name a philosopher" (2024) to "apply it" (2025). Expect another applied or named-thinker stem; **Foucault and Lyotard** are the next likely names. Both recent 20-markers say "critically" or "how relevant", so the **limits are compulsory**. 2026 had no stem on this.
-
-*2012 and 2015 wording and marks are from your 1995–2021 compilation; 2024 and 2025 are from the published papers.*
+**Nearby:** multi-sited and critical ethnography (2025, 10); culture as an "integrated-closed" system (2025, 15); fieldwork ethics (2026, 10).
 
 ---
 
-## 1. What it is
+## 1. The idea
 
-**Plain version:** suspicion of big confident stories, and of anyone who claims to tell the whole truth about other people.
+We grow up with big stories: *science brings progress, development helps everyone.*
 
-- **Definition:** a late-twentieth-century movement that rejects universal truths and grand theories, treats knowledge and identity as ==constructed, plural and bound up with power==, and attends to language, representation and the position of the knower.
-- **Lyotard, *The Postmodern Condition: A Report on Knowledge* (1979):** ==the postmodern is "incredulity toward metanarratives"== — progress, reason, science, Marxism.
-- **Postmodernity vs postmodernism:**
-  - *postmodernity* is the condition: post-industrial, globalised, media-saturated. Jameson, *Postmodernism, or, the Cultural Logic of Late Capitalism* (1991).
-  - *postmodernism* is the theory.
-  - *post-structuralism* is its French philosophical core.
-- **In anthropology:** less a theory of culture than a ==critique of how anthropology knows and writes== — the reflexive, literary turn of the 1980s.
+- **Lyotard** (*The Postmodern Condition*, **1979**): ==**"incredulity toward metanarratives"**==. Stop trusting any one story that explains everything.
+- Knowledge is **made** by people, from a **position**, and tied to **power**.
+- **Postmodernity** is the condition we live in: global, full of media. **Postmodernism** is the theory.
 
-## 2. The philosophers
+**The thinkers**
 
-| Thinker | Work | Carry into anthropology |
-|---|---|---|
-| Lyotard | *The Postmodern Condition* 1979 | No metanarratives; local "language games" |
-| **Derrida** | "Structure, Sign and Play" 1966; *Of Grammatology*, *Writing and Difference* 1967 | Deconstruction; binaries are hierarchies; *différance* |
-| **Foucault** | *Archaeology of Knowledge* 1969; *Discipline and Punish* 1975; *History of Sexuality* I 1976 | **Power/knowledge**; discourse produces its objects |
-| Baudrillard | *Simulacra and Simulation* 1981 | Hyperreality |
-| Jameson | *Cultural Logic of Late Capitalism* 1991 | Postmodernity as a stage of capitalism |
-| Said | *Orientalism* 1978 | Representation as domination — the bridge into anthropology |
-
-## 3. Why anthropology turned — the pressures
-
-- **Asad (ed.), *Anthropology and the Colonial Encounter* (1973)** — the discipline grew inside colonial power.
-- **Malinowski, *A Diary in the Strict Sense of the Term* (1967)** — the "objective observer" was a pose.
-- **Said, *Orientalism* (1978).**
-- **Fabian, *Time and the Other* (1983)** — the ==**denial of coevalness**== (allochronism): living people placed in a "primitive" past.
-- **Geertz's textual turn** — culture as text (1973); *Works and Lives: The Anthropologist as Author* (1988).
-- **Experimental ethnographies:**
-  - Rabinow, *Reflections on Fieldwork in Morocco* (1977);
-  - Crapanzano, *Tuhami: Portrait of a Moroccan* (1980);
-  - Shostak, *Nisa* (1981);
-  - Dwyer, *Moroccan Dialogues* (1982).
-- **Feminism** — whose experience counted as "the culture"?
-
-## 4. The canon
-
-- **Santa Fe seminar 1984** (School of American Research) produced **Clifford & Marcus (eds.), *Writing Culture: The Poetics and Politics of Ethnography* (1986)**.
-- **Clifford, "Partial Truths":** ethnographic truths are ==**"inherently partial — committed and incomplete"**==. Ethnography is writing: rhetorical, institutional, generic, political, historical.
-- **Clifford, "On Ethnographic Authority" (1983)** — four modes of authority:
-  - **experiential** ("I was there");
-  - **interpretive**;
-  - **dialogic**;
-  - **polyphonic**.
-- **Marcus & Fischer, *Anthropology as Cultural Critique: An Experimental Moment in the Human Sciences* (1986)** — a ==**"crisis of representation"**==; an experimental moment; anthropology as **cultural critique** of one's own society.
-- **Tyler, "Post-Modern Ethnography: From Document of the Occult to Occult Document" (1986)** — ethnography should **evoke, not represent**. He had defined cognitive anthropology in 1969 (← 6-I).
-- **Rosaldo, *Culture and Truth* (1989)** — the **positioned subject**. He understood Ilongot headhunters' grief and rage only after his wife's death.
-- **Abu-Lughod, "Writing against Culture" (1991)** — "a culture" fixes difference and hierarchy; write ethnographies of the particular.
-- **Gupta & Ferguson, "Beyond 'Culture'" (1992); *Anthropological Locations* (1997)** — culture is not tied to a place; the field/home divide is constructed.
-- **Marcus, "Ethnography in/of the World System: The Emergence of Multi-Sited Ethnography" (1995)** — follow the people, the thing, the metaphor, the conflict.
-- **Appadurai (1990; *Modernity at Large* 1996)** — five scapes of global flow.
-
-## 4A. Appadurai's global cultural economy (2023, 20M)
-
-Source: "Disjuncture and Difference in the Global Cultural Economy" (**1990**), expanded in *Modernity at Large* (**1996**).
-
-**Plain version:** the world is not simply becoming American. People, images, machines, money and ideas all move, but at different speeds and in different directions. Culture is made in the gaps between them.
-
-| Scape | What flows | Indian example |
-|---|---|---|
-| **Ethnoscape** | people: migrants, tourists, refugees | Gulf workers from Kerala |
-| **Mediascape** | images and media | Hindi films in Nigeria; K-dramas in the North-East |
-| **Technoscape** | technology | Bengaluru's IT services |
-| **Financescape** | money | remittances, stock markets |
-| **Ideoscape** | political ideas | democracy, rights, Ambedkarite groups abroad |
-
-**His main claims:**
-- **Homogenisation vs heterogenisation** is the central tension. Global things are **indigenised**: cricket became Indian.
-- **Disjuncture:** the flows do not line up, so there is no single centre and periphery.
-- **Imagination is a social practice:** ordinary people plan lives using images from elsewhere.
-- **Deterritorialisation:** groups live away from their homeland but still act on it, e.g. diaspora politics.
-- **The nation-state** is strained, because no state controls all five flows.
-
-**"Critically":**
-
-| Strength | Weakness |
+| Name | One line to carry |
 |---|---|
-| breaks the simple "Westernisation" story | power is underplayed: money and media are still concentrated in a few countries (Heyman and Campbell, 2009) |
-| gives weight to imagination and agency | many people cannot move at all; borders have hardened |
-| pushes method towards multi-sited fieldwork | the scapes overlap and are hard to measure |
-| treats culture as open, not bounded | newness is overstated: trade, empire and migration are old |
+| **Lyotard**, 1979 | No big stories |
+| **Derrida**, 1966–67 | Every pair hides a ranking |
+| **Foucault**, 1970s | **Power/knowledge**: who writes the file on you has power over you |
+| **Said**, *Orientalism*, 1978 | The West made an "East" in order to rule it |
+| **Baudrillard**, 1981 | Copies can become more real than the real |
 
-**Update:** he later wrote *Fear of Small Numbers* (2006), on how globalisation can also produce violence against minorities.
+---
 
-**Verdict:** the five scapes describe *how* culture moves better than they explain *who* controls the movement. Join them to political economy.
+## 2. Why anthropology turned
 
-![Five scapes that do not line up](images/6J_1_five_scapes.png)
+1. **Empire ended.** **Talal Asad** (**1973**) showed that anthropology grew up inside colonial power.
+2. **Malinowski's *Diary* (1967)** showed that the calm observer was partly a pose.
+3. **Said** (1978): describing others can be a way to rule them.
+4. **Johannes Fabian** (*Time and the Other*, **1983**): books placed living people in the "past", as if they were our ancestors.
+5. **Geertz** (**1973**): culture is like a text. Then the anthropologist is an author, and authors can be questioned.
+6. **Women and native scholars** asked: whose life was called "the culture"?
 
-## 5. The basic features (the 2015 question) — attach a name to each
+**First experiments:** **Rabinow**, *Reflections on Fieldwork in Morocco* (**1977**) · **Crapanzano**, *Tuhami* (**1980**) · **Shostak**, *Nisa* (**1981**).
 
-| # | Feature | Anthropologist |
+---
+
+## 3. Features, each with a name (2015)
+
+| In plain words | Exam word | Name |
 |---|---|---|
-| 1 | Crisis of representation | Marcus & Fischer 1986 |
-| 2 | No master paradigm (evolutionism, functionalism, structuralism dethroned) | Lyotard; Marcus & Fischer |
-| 3 | Ethnography as text; truths partial | Clifford 1986; Geertz 1988 |
-| 4 | Reflexivity — the author's position | Rabinow 1977; Rosaldo 1989 |
-| 5 | Polyphony and dialogue — informants as co-authors | Clifford 1983; Crapanzano; Dwyer |
-| 6 | Culture contested, hybrid, open — not a bounded whole | Abu-Lughod 1991; Gupta & Ferguson 1992 |
-| 7 | Power/knowledge; colonial critique | Foucault; Asad; Said; Fabian |
-| 8 | Epistemological relativism | Tyler (strong); Clifford (moderate) |
-| 9 | Experimental writing — life histories, dialogue, evocation | Shostak; Tyler |
-| 10 | Multi-sited, global | Marcus 1995; Appadurai 1996 |
+| Can we honestly speak for others? | **Crisis of representation** | **Marcus & Fischer**, *Anthropology as Cultural Critique*, **1986** |
+| No account is complete | **Partial truths** | **Clifford & Marcus**, *Writing Culture*, **1986** |
+| Say who you are, and how it shaped the work | **Reflexivity** | Rabinow; **Rosaldo 1989** |
+| Let many people speak | **Polyphony, dialogue** | Clifford; Crapanzano |
+| No people is a sealed box | **"Writing against culture"** | **Abu-Lughod 1991**; Gupta & Ferguson 1992 |
+| Knowledge serves someone | **Power/knowledge** | Foucault; Asad |
+| Follow people, things and conflicts across places | **Multi-sited ethnography** | **Marcus 1995** |
+| Try new forms of writing | **Evoke, do not represent** | **Stephen Tyler 1986** |
 
-> **Answer line:** "Postmodern anthropology is less a new theory of culture than a new theory of ethnography: it asks who has the authority to describe a culture, and how."
+**Example for reflexivity:** Ilongot headhunters told **Rosaldo** that grief made them angry enough to kill. He did not understand until his own wife died in the field. What you have lived shapes what you can see.
 
-**Realist vs postmodern ethnography (Fig. 1) — eight bases:**
+**Geertz is the precursor, not a postmodernist.** He read culture as a text but kept the reader's authority, and said little on power.
 
-| Basis | Realist (to c. 1970) | Postmodern (1980s on) |
+> **Shape for 2015:** album → why it came → six to eight features with names → critique → what lasted.
+
+---
+
+## 4. How writing changed (2020)
+
+| Stage | How it sounds | Example |
 |---|---|---|
-| Authority | "I was there"; objective | Questioned; **reflexive** |
-| Voice | One | **Polyphony**, dialogue |
-| Culture | Bounded whole | Contested, open |
-| Time | Ethnographic present | History, coevalness |
-| Theory | Master paradigm | No metanarrative |
-| Text | Transparent window | Rhetoric — **partial truths** |
-| Aim | Science of society | Evocation; critique |
-| Exemplar | *Argonauts* 1922; *The Nuer* 1940 | *Writing Culture* 1986 |
+| **Armchair** | "Savages believe…" | **Frazer**, *The Golden Bough*, 1890 |
+| **Realist** | "The Nuer do…" One calm voice, no time | **Malinowski**, *Argonauts*, 1922; **Evans-Pritchard**, *The Nuer*, 1940 |
+| **Interpretive** | "This is what the cockfight says…" | **Geertz**, 1973 |
+| **Reflexive** | "A friend told me, and I may be wrong…" | *Writing Culture*, 1986 |
+| **Now** | Several places, film, online, shared authorship | Marcus, 1995 |
 
-![Realist and postmodern ethnography](images/6J_3_one_voice_many.png)
+| | Old | New |
+|---|---|---|
+| Authority | "I was there" | Open to question |
+| Voice | One | Many |
+| Culture | A closed whole | Open, argued over |
+| Time | Frozen present | History, change |
+| Aim | A science of society | Understanding, critique |
 
-## 6. Derrida and deconstruction (the 2024 question)
+![One voice, many voices](images/6J_3_one_voice_many.png)
 
-- **Jacques Derrida (1930–2004).**
-  - **"Structure, Sign and Play in the Discourse of the Human Sciences"** — Johns Hopkins, October 1966.
-  - ***Of Grammatology***, ***Writing and Difference***, *Speech and Phenomena* — all 1967.
-- **Deconstruction is ==a practice of reading, not destruction==.**
-- **Concepts:**
-  - **logocentrism** — the belief in a fixed centre of meaning (reason, truth, the speaking subject);
-  - **phonocentrism** — speech privileged over writing;
-  - **binary oppositions** are hierarchies: one term is privileged, the other is defined as its lack;
-  - ==***différance*** = to differ + to defer==: meaning comes from difference between signs and is endlessly deferred;
-  - **trace** — each sign carries traces of others;
-  - **supplement** — what is added as secondary turns out to be necessary;
-  - ==**"Il n'y a pas de hors-texte" — "there is nothing outside the text"**== means nothing reaches us outside some system of signs and context. It does **not** mean the world is unreal.
-- **The four steps:**
-  1. **Identify** the binary (A/B).
-  2. **Expose** the hierarchy (A > B).
-  3. **Reverse** it — A depends on B (B ⊂ A).
-  4. **Displace** it — the opposition is unstable (A ⇄ B).
-![Deconstruction in four steps](images/6J_2_deconstruction.png)
+**But:** too much "me" can push the people off the page.
 
-- **Derrida on Lévi-Strauss — the line that lifts the answer:**
-  - **1966:** structure needs a centre that is itself outside the structure's play. Deny the centre and there is only free play. The **engineer/bricoleur** contrast collapses, because all thought is bricolage.
-  - **"The Violence of the Letter: From Lévi-Strauss to Rousseau"** (in *Of Grammatology*): Lévi-Strauss's Nambikwara "writing lesson" in *Tristes Tropiques* (1955) linked writing to domination. Derrida replies that this romanticises an innocent oral society, since violence and classification precede alphabetic writing ("arche-writing"). The result is ==**ethnocentrism in reverse**==.
-- **Anthropological uses:**
-  - ethnography read as text (Clifford's partial truths; Tyler's evocation);
-  - binaries to deconstruct — civilised/primitive, modern/traditional, writing/speech, culture/nature, observer/observed, home/field, self/Other, emic/etic;
-  - "tribe", "caste" and "primitive" as colonial constructions (Cohn; Dirks).
-- **Critique:**
-  - obscurity and textualism — material inequality recedes;
-  - relativism and nihilism (Habermas);
-  - political quietism — though Derrida later wrote "Force of Law" (1990) on justice;
-  - "nothing outside the text" is often misread;
-  - it suits texts better than fieldwork (Spiro, Harris).
+> **Close:** from a window, to a reading, to a conversation.
 
-## 7. Postmodernism and the marginalised (the 2025 question)
+---
 
-**GIVES**
-- **Deconstructs dominant narratives** — development as a discourse. Escobar, *Encountering Development* (1995); Ferguson, *The Anti-Politics Machine* (1990, Lesotho).
-- **Power/knowledge: whose knowledge counts** — indigenous knowledge legitimised (FRA 2006).
-- **Categories unmade** — the Criminal Tribes Act 1871, repealed 1952 (denotified tribes); PTG renamed **PVTG**.
-- **Voice and polyphony** — Subaltern Studies (Ranajit Guha, from 1982).
-- **Situated knowledge** — Haraway 1988; ==**Gopal Guru (2002): "theoretical Brahmins and empirical Shudras"**==.
-- **Reflexive, collaborative research** — consent, partnership.
-- **Recognition of plural identities** — Butler 1990; Dalit and Adivasi assertion.
+## 5. Derrida and deconstruction (2024)
 
-**COSTS**
-- **Relativism undercuts rights** — human rights are a metanarrative the poor need.
-- **Fragmentation** weakens solidarity.
-- **Discourse over land, wages and violence** (Harris 1999).
-- **Elitist prose** — Nussbaum on Butler, "The Professor of Parody" (1999).
-- ==**Spivak, "Can the Subaltern Speak?" (1988)**== — intellectuals who "give voice" may speak over the subaltern.
+"Structure, Sign and Play" (**1966**) · ***Of Grammatology* (1967)** · *Writing and Difference* (**1967**)
 
-**RESOLUTION**
-- **Strategic essentialism** (Spivak) — use an identity politically while knowing it is constructed.
-- **Ethical, militant anthropology** — Scheper-Hughes, "The Primacy of the Ethical" (1995).
-- **Voice made law** — PESA 1996, FRA 2006.
+**Example:** we say "doctor" and "lady doctor". Nobody says "gentleman doctor". The word looks neutral but quietly means a man. Deconstruction makes that hidden ranking show. It is **a way of reading, not destruction**.
 
-> **Indian case — Niyamgiri (2013):** the Supreme Court (*Orissa Mining Corporation v. MoEF*) let the **Dongria Kondh gram sabhas** decide whether bauxite mining affected their religious and cultural rights. All twelve sabhas consulted rejected it: a local sacred voice against a development metanarrative.
+**Four moves**
+1. **Find** the pair: man/woman
+2. **Expose** the ranking: one side is treated as normal
+3. **Reverse** it: the "normal" side needs the other to look normal
+4. **Displace** it: do not crown a new boss; stop trusting the pair
 
-> **Answer line:** "Postmodernism empowers the marginalised when its suspicion of power is joined to a defence of rights."
+![Deconstruction](images/6J_2_deconstruction.png)
 
-## 8. The internal critique — feminists
+**His words**
+- **Logocentrism:** belief that meaning has one fixed centre, such as reason or God. This is his target.
+- ***Différance*:** meaning **differs** (a word means by not being another) and is **deferred** (put off). A dictionary only gives you more words.
+- **Trace:** each word carries marks of the words it is not.
+- **"There is nothing outside the text":** we never reach the world except through some system of signs. It does **not** say the world is unreal.
 
-- **Clifford excused the absence of feminists** from *Writing Culture*, arguing that feminist work changed content, not textual form.
-- **Mascia-Lees, Sharpe & Cohen, "The Postmodernist Turn in Anthropology: Cautions from a Feminist Perspective" (*Signs*, 1989)** — feminism questioned objectivity first, and it kept a politics.
-- **Behar & Gordon (eds.), *Women Writing Culture* (1995).**
-- **Abu-Lughod (1991)** — feminists and "halfies" were already writing against culture.
-- **Faye Harrison (ed.), *Decolonizing Anthropology* (1991)** — native and Third-World scholars had long been doing this work.
+**Derrida on Lévi-Strauss: the point that lifts the answer**
+- Lévi-Strauss told how writing brought power and trickery to the Nambikwara of Brazil, a people without writing.
+- Derrida replied that this dreams of an **innocent people**. Naming, ranking and violence were there before the alphabet. It is **ethnocentrism in reverse**.
 
-## 9. Criticism and legacy
+**In anthropology**
+- Pairs to open up: civilised/primitive, modern/traditional, tribe/caste, home/field, observer/observed.
+- "Civilised" means nothing without a "primitive" to stand on.
+- "Tribe" and "caste" as fixed boxes owe much to colonial record-keeping (**Cohn, Dirks**).
 
-| Criticism | Who |
+**Critically**
+- Hunger and land are not texts.
+- **Habermas:** it slides into relativism.
+- Hard prose; it suits books better than fieldwork (**Spiro, Harris**).
+- *In his favour:* he later wrote on justice ("Force of Law", 1990).
+
+> **Close:** it gives no final answer. It stops the wrong answer from looking natural.
+
+---
+
+## 6. Appadurai's global cultural economy (2023)
+
+"Disjuncture and Difference in the Global Cultural Economy" (**1990**) · ***Modernity at Large* (1996)**
+
+**Example:** a Kerala nurse in Dubai. She moved. Her salary goes home. Her family watches Korean dramas on phones made in China and talks about women's rights.
+
+| Flow | Exam word | Indian case |
+|---|---|---|
+| People | **Ethnoscape** | Gulf workers |
+| Images | **Mediascape** | Hindi films in Nigeria |
+| Machines | **Technoscape** | Bengaluru's IT |
+| Money | **Financescape** | Remittances |
+| Ideas | **Ideoscape** | Rights; Ambedkarite groups abroad |
+
+**His claims**
+- **Disjuncture:** the flows are out of step. A country may welcome the money and stop the people.
+- So there is **no single centre** and edge.
+- **Sameness against difference** is the main tension. Global things are made local: cricket became Indian.
+- **Imagination** matters: ordinary people plan their lives from images of elsewhere.
+- **Deterritorialisation:** groups live away from home but still act on it, as in diaspora politics.
+- **The nation-state** is strained; it cannot control all five flows.
+
+![Five scapes](images/6J_1_five_scapes.png)
+
+| For | Against |
 |---|---|
-| Anti-science, relativism | **Spiro 1996** (*Comparative Studies in Society and History*); D'Andrade 1995 |
-| Obscurantism, idealism, neglect of material causes | **Harris, *Theories of Culture in Postmodern Times* (1999)** |
-| Navel-gazing — the author replaces the people | Sangren 1988 (*Current Anthropology*) |
-| Fashion; relativism as a dead end | Gellner, *Postmodernism, Reason and Religion* (1992) |
-| Confuses moral advocacy with knowledge | D'Andrade, "Moral Models in Anthropology" (1995) |
-| A critique of Western authority written by Western academics | Harrison 1991 |
+| Breaks the simple "everyone is turning Western" story | Money and media still sit in a few places |
+| Gives ordinary people imagination and choice | Many people cannot move at all |
+| Led to multi-sited fieldwork | Trade, empire and migration are old |
 
-**Legacy (the verdict):** ==it faded as a programme for writing and won as a sensibility==. Reflexivity, ethics, consent, collaboration, attention to voice and power, multi-sited fieldwork and the critique of bounded cultures are now ordinary anthropology.
+He later wrote ***Fear of Small Numbers* (2006)**: globalisation can also feed violence against minorities.
 
-## 10. Comparisons
-
-- **Geertz vs postmodern**
-  - Geertz is the **precursor**: culture as text, read *over the shoulders* of natives, with the interpreter's authority retained, integrated webs of significance, and little attention to power.
-  - The postmodernists question that authority, treat culture as fragmented, and put power at the centre.
-- **Lévi-Strauss vs Derrida**
-  - Lévi-Strauss: stable, centred, universal structure; binaries mediated in myth; meaning fixed by position in the system.
-  - Derrida: decentred free play; binaries are hierarchies to be reversed and displaced; meaning deferred (*différance*).
-  - On writing, Lévi-Strauss ties it to domination (the Nambikwara lesson); Derrida says violence precedes writing.
-- **Postmodernism vs Marxism on justice**
-  - Postmodernism locates oppression in discourse and categories, works through plural identities and rejects metanarratives.
-  - Marxism locates it in relations of production, works through a class, and is itself a metanarrative.
-  - Their weaknesses: relativism and fragmentation for the first; neglect of caste, gender and culture for the second.
-
-## 11. India
-
-- **Subaltern Studies** (Guha 1982 on); Spivak 1988 as its self-critique.
-- **Colonial knowledge:**
-  - Cohn, *Colonialism and Its Forms of Knowledge* (1996) — the census as a technology of rule;
-  - **Dirks, *Castes of Mind* (2001)** — caste hardened by colonial classification;
-  - Inden, *Imagining India* (1990).
-  - Use these for the 2024 Paper II question, balanced with Srinivas and Dumont.
-- **"Tribe as a colonial construct"** (Paper II 2016); Xaxa (1999) on tribes as indigenous people.
-- **Voices from below** — Raheja & Gold, *Listen to the Heron's Words* (1994); Veena Das, *Critical Events* (1995).
-- **Gopal Guru 2002**; Guru & Sarukkai, *The Cracked Mirror* (2012).
-- **A reflexive precursor** — Srinivas, *The Remembered Village* (1976), written from memory after his field notes burned at Stanford in 1970.
-- **Niyamgiri 2013.**
-
-## 12. Key attributions (curated)
-
-| Scholar | Year | Work / idea |
-|---|---|---|
-| Malinowski | 1967 | *Diary* published |
-| Derrida | 1966 / 1967 | "Structure, Sign and Play" / *Of Grammatology* |
-| Asad | 1973 | *Anthropology and the Colonial Encounter* |
-| Rabinow | 1977 | *Reflections on Fieldwork in Morocco* |
-| Said | 1978 | *Orientalism* |
-| Lyotard | 1979 | *The Postmodern Condition* |
-| Crapanzano | 1980 | *Tuhami* |
-| Fabian | 1983 | *Time and the Other* |
-| Clifford | 1983 / 1986 | "On Ethnographic Authority" / "Partial Truths" |
-| Clifford & Marcus | 1986 | *Writing Culture* (Santa Fe 1984) |
-| Marcus & Fischer | 1986 | *Anthropology as Cultural Critique* |
-| Tyler | 1986 | "Post-Modern Ethnography" |
-| Geertz | 1988 | *Works and Lives* |
-| Spivak | 1988 | "Can the Subaltern Speak?" |
-| Rosaldo | 1989 | *Culture and Truth* |
-| Mascia-Lees et al. | 1989 | Feminist caution |
-| Abu-Lughod | 1991 | "Writing against Culture" |
-| Marcus | 1995 | Multi-sited ethnography |
-| Escobar | 1995 | *Encountering Development* |
-| Scheper-Hughes | 1995 | "The Primacy of the Ethical" |
-| Spiro | 1996 | Modernist critique |
-| Harris | 1999 | *Theories of Culture in Postmodern Times* |
-| Dirks | 2001 | *Castes of Mind* |
-| Gopal Guru | 2002 | "How Egalitarian Are the Social Sciences in India?" |
-
-## The traps
-
-1. **Deconstruction is not destruction** — it reverses and displaces.
-2. **"Nothing outside the text" does not deny reality.**
-3. **Geertz is a precursor**, not a postmodernist.
-4. **Postmodernity (the condition) ≠ postmodernism (the theory).**
-5. **"Critically" and "how relevant" stems need the limits** — never write a celebration.
-6. **Attach anthropologists to each feature**, not only philosophers.
-7. Clifford and Marcus disliked the label "postmodern"; textbooks also call it the **reflexive or literary turn**.
+> **Close:** it tells us *how* culture moves better than *who* controls the movement. Join it to political economy.
 
 ---
 
-## Closed-book recall drill
+## 7. Social justice and the marginalised (2025) 🔁 *Will repeat in Paper 2*
 
-**Concepts (5)**
-1. Lyotard's definition, with book and year.
-2. The crisis of representation in two sentences, with its source.
-3. Ten features, each with a name.
-4. Clifford's four modes of authority.
-5. Deconstruction's four steps, and *différance*.
+**It helps, because it asks who was left out**
+- **Questions development:** **Escobar**, *Encountering Development* (**1995**): "development" can be a way to rule.
+- **Breaks labels:** the **Criminal Tribes Act, 1871** called whole communities criminal; they were denotified in 1952. "Primitive tribal groups" became **PVTGs**.
+- **Asks whose knowledge counts:** forest knowledge and the **Forest Rights Act, 2006**. **Gopal Guru (2002)**: ==**"theoretical Brahmins and empirical Shudras"**==. Dalits supply the experience; others write the theory.
+- **Lets people speak:** **Subaltern Studies** (Ranajit Guha, from 1982); Dalit life stories.
+- **Niyamgiri, 2013:** the Supreme Court sent the decision on a bauxite mine to the **Dongria Kondh** gram sabhas. All twelve said no.
 
-**Attributions (5)**
-6. Editors, year and seminar of *Writing Culture*.
-7. Clifford's "partial truths" phrase, word for word.
-8. Derrida's two critiques of Lévi-Strauss, with titles.
-9. Asad, Said and Fabian — book and year each.
-10. Niyamgiri in three lines.
+**It can hurt**
+- **If no story is true, human rights is only a story too.** The poor need it to be more.
+- Many small identities, little unity.
+- Talk about words can replace land, wages and safety (**Harris**, 1999).
+- Hard prose shuts out the people it is about.
+- **Spivak**, "Can the Subaltern Speak?" (**1988**): those who "give voice" may speak over people.
 
-**Comparisons (3)**
-11. Realist vs postmodern ethnography on eight bases.
-12. Geertz vs postmodernists.
-13. Lévi-Strauss vs Derrida.
+**Way out**
+- **Strategic essentialism** (Spivak): use an identity to fight, while knowing it is made.
+- **Ethics first:** **Scheper-Hughes** (**1995**).
+- **Voice made law:** **PESA 1996**, FRA 2006.
 
-**Outline (1)**
-14. In **twenty minutes**, write the 2025 answer — gives, Indian case, costs, resolution. Count your Indian cases (aim for three).
+> **Close:** it empowers when doubt about power is joined to a defence of rights.
 
 ---
 
-## Linkages
-- **6-H** — Geertz as precursor.
-- **6-D** — Derrida against Lévi-Strauss.
-- **6-I** — Tyler's arc from cognitive to postmodern.
-- **2.1** — Appadurai; culture as an "integrated-closed system" (2025).
-- **Topic 8** — fieldwork ethics (2026), multi-sited ethnography (2025), data presentation (2020).
-- **Paper II** — the colonial history of Indian anthropology (2024), tribe as a colonial construct (2016), PVTG nomenclature (2024), PESA and FRA.
+## 8. Critique and what lasted
+
+| Complaint | Name |
+|---|---|
+| It gives up on science | **Spiro 1996**; D'Andrade 1995 |
+| It ignores material causes | **Harris**, 1999 |
+| If all views are equal, nothing can be wrong | **Gellner**, 1992 |
+| The author replaces the people | Sangren 1988 |
+| **Feminists:** we questioned objectivity first, and *Writing Culture* left us out | Mascia-Lees and others, **1989**; *Women Writing Culture*, 1995 |
+
+**Lasted:** reflexivity, consent, working with communities, attention to voice and power, multi-sited work.
+
+> **Close:** it faded as a school and stayed as a conscience.
+
+---
+
+## Do not mix up
+- **Geertz** reads the text / **postmodernists** ask who wrote it
+- **Lévi-Strauss:** pairs are fixed and get joined / **Derrida:** pairs are ranked and get upset
+- **Deconstruction** / destruction
+- **Stephen Tyler** (6-I, then postmodern) / **E. B. Tylor** (6-A)
+- **Marxism:** oppression lies in work and property / **Postmodernism:** in words and labels too
+
+## Say these aloud
+1. The album: what does it stand for?
+2. Six reasons anthropology turned.
+3. Eight features, with names.
+4. How "The Nuer do…" became "a friend told me…".
+5. "Lady doctor" in four moves, and Derrida's reply to Lévi-Strauss.
+6. The nurse and the five flows.
+7. How it helps the marginalised, how it hurts, and the way out.

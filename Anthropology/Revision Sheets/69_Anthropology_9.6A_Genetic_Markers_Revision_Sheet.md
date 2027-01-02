@@ -13,9 +13,9 @@
 
 | Year | Question | Marks |
 |---|---|---|
-| 2025 | What are genetic markers? Their use for population variation, disease and forensics | — |
-| 2024 | The genetics and inheritance of ABO and Rh | — |
-| 2022 | How HLA differs from red-cell antigen systems | — |
+| 2025 | What are genetic markers? Their use for population variation, disease and forensics | **20** |
+| 2024 | The genetics and inheritance of ABO and Rh | 15 |
+| 2022 | How HLA differs from red-cell antigen systems | 15 |
 | 2016 | Rh blood group (note) | 10 |
 | 2013 | Genetic markers; why blood groups make good markers | 15 |
 | 2012 | ABO in disputed paternity | **20** |
@@ -76,6 +76,10 @@
   2. At delivery, the baby's blood enters her circulation and she makes anti-D antibodies.
   3. In her next Rh+ pregnancy, those antibodies destroy the baby's red cells (erythroblastosis foetalis).
   4. The first baby is spared. ==It is prevented by giving the mother **anti-D immunoglobulin**.==
+
+**Draw this (2024, 2016, 45 sec):**
+
+![Rh disease of the newborn](images/9.6A_1_rh_disease.png)
 
 **Other red-cell systems:**
 - **MN** — codominant (Landsteiner & Levine, 1927)

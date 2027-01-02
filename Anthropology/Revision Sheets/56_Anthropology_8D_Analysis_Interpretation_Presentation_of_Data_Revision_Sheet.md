@@ -3,7 +3,7 @@
 
 **Exact syllabus wording:** *"Research methods in anthropology: … (d) Analysis, interpretation and presentation of data"* — plus sampling, which the papers attach to it.
 
-> **How to use this.** This is your only revision source for 8-D. Read it in 12 minutes, then do the drill with the sheet closed. Each 🪝 line is a memory peg. **Mains Value: High** — sampling has been asked twice for big marks.
+> **How to use this.** This is your only revision source for 8-D. Read it in 12 minutes, then do the drill with the sheet closed. Each 🪝 line is a memory peg. **Mains Value: High** — sampling has been asked twice, and **qualitative analysis once for 20 marks (2023)**.
 
 ---
 
@@ -12,6 +12,7 @@
 | Year | Question | Marks |
 |---|---|---|
 | 2024 | Discuss the applicability of various sampling techniques in selecting the study group | 15 |
+| **2023** | Describe various methods of qualitative data analysis. Highlight some popular computer softwares used in qualitative analysis → **§3A** *(added 29 Dec)* | **20** |
 | 2020 | How have interpretation and presentation of data changed from classical to contemporary writing in anthropological texts? | 15 |
 | 2010 | Systematic, stratified and multistage sampling | **30** |
 | 2006 | Life-table (note) | — |
@@ -83,6 +84,44 @@ Imagine coming home with twelve notebooks, three hundred hours of tape and two h
 - ==**Grounded theory** (Glaser & Strauss, 1967):== build your categories **from the data upward**, rather than starting with a theory and testing it.
 
 > **Exam line:** "Analysis organises raw data, codes it into themes and, where useful, counts it — often building categories from the data upward, as in grounded theory."
+
+---
+
+## 3A. Methods of qualitative analysis, and the software (2023, 20 marks) — added 29 Dec
+
+**Define:** finding patterns and meaning in words, images and acts, not numbers. It starts in the field and goes round in a loop.
+
+**The common path:** transcribe → read and re-read → code → group into themes → write memos → check against odd cases → write.
+
+| Method | What it does | Name | Field example |
+|---|---|---|---|
+| **Thematic** | Finds patterns that run across interviews | **Braun & Clarke 2006** | What mothers say about vaccines |
+| **Content** | Sorts, and may count, what texts contain | Berelson; Krippendorff | Caste words in marriage advertisements |
+| **Grounded theory** | Builds theory from the data: open → axial → selective coding | **Glaser & Strauss 1967**; Strauss & Corbin 1990 | Why young people leave a village |
+| **Narrative** | Studies how a story is told | Labov; life histories | A migrant's life story |
+| **Discourse** | Asks how language carries power | **Foucault**; Fairclough | "Backward" in development papers |
+| **Domain and componential** | Maps the insider's categories | **Spradley 1979** | Kinds of illness, kinds of rice |
+| **Interpretive** | Reads action for meaning | **Geertz 1973** | The Balinese cockfight |
+
+🪝 **T-C-G-N-D-D-I:** *Ten Careful Girls Never Dropped Data In.*
+
+**Software (CAQDAS: computer-assisted qualitative data analysis software)**
+
+| Software | Remember |
+|---|---|
+| **NVivo** | Australia; grew out of NUD*IST; text, audio, video |
+| **ATLAS.ti** | Germany, 1993, Thomas Muhr; network maps of codes |
+| **MAXQDA** | Germany, 1989; good for mixed methods |
+| **Dedoose** | Online; teams; mixed methods |
+| **QDA Miner · Quirkos** | Two more names, if you need them |
+| **ANTHROPAC** | Made for anthropologists: free lists, pile sorts |
+
+- **What it helps with:** storing, coding, searching, linking, working in teams, and leaving a trail others can check.
+- **What it cannot do:** interpret. It may pull you away from context, push you to count codes, and it costs money and training. AI tools now suggest codes, which raises questions of **consent and privacy**.
+
+> **Close:** the software manages the data; the anthropologist still has to understand it.
+
+*Software facts checked on 29 Dec (University of Surrey CAQDAS pages; Paulus & Lester 2020). ANTHROPAC and the scholars' names are from general knowledge.*
 
 ---
 
@@ -186,6 +225,7 @@ Imagine coming home with twelve notebooks, three hundred hours of tape and two h
 3. The five probability methods, with one field use each.
 4. The four non-probability methods, with one field use each.
 5. Validity vs reliability.
+5a. Seven methods of qualitative analysis with a name each; four software packages and one limit.
 
 **Story pegs — tell each in one line**
 
@@ -208,4 +248,4 @@ Imagine coming home with twelve notebooks, three hundred hours of tape and two h
 - **6-H** — Geertz's thick description.
 - **6-J** — *Writing Culture* and the crisis of representation.
 - **Unit 9** — demography.
-- **Paper II** — sampling tribal households; the NFHS.
+- 🔁 **Will repeat in Paper 2** — sampling tribal households; the NFHS.

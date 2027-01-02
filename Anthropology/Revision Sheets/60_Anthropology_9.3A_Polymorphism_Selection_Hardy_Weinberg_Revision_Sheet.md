@@ -1,4 +1,4 @@
-# 9.3-A — Genetic Polymorphism, Selection, Mendelian Population and the Hardy–Weinberg Law
+1# 9.3-A — Genetic Polymorphism, Selection, Mendelian Population and the Hardy–Weinberg Law
 ### Revision sheet · UPSC Anthropology Paper I · everything here is to be memorised
 
 **Exact syllabus wording:** *"Concept of genetic polymorphism and selection, Mendelian population, Hardy–Weinberg law …"*
@@ -12,6 +12,7 @@
 | Year | Question | Marks |
 |---|---|---|
 | 2026 | Genetic polymorphism and natural selection (note) | 10 |
+| **2023** | What assumptions must be met for a population to be in genetic equilibrium? Explain the importance of genetic equilibrium → **§2A** *(added 30 Dec)* | **15** |
 | 2022 | Balanced and transient genetic polymorphism (note) | 10 |
 | 2019 | Differentiate transient and balanced polymorphism, with human examples | 15 |
 | 2017 | Hardy–Weinberg law (note) | 10 |
@@ -28,7 +29,7 @@
 | 1997 | Mendelian population and anthropo-genetic variation in India | — |
 | 1996 | Balanced polymorphism and relaxed selection (malaria) | — |
 
-**Favourite questions:** balanced vs transient polymorphism (2019, 2022) and Hardy–Weinberg with its conditions (2011, 2017).
+**Favourite questions:** balanced vs transient polymorphism (2019, 2022) and Hardy–Weinberg with its conditions (2011, 2017, 2023).
 
 *Questions on the forces of change, genetic load and consanguinity are counted in 9.3-B.*
 
@@ -70,6 +71,23 @@
 
 > **Line:** ==Equilibrium is the default; every change in gene frequency points to a force== — mutation, migration, drift, non-random mating or selection.
 
+## 2A. Ready answer: genetic equilibrium (2023, 15 marks) — added 30 Dec
+
+- **Open:** a population is in equilibrium when its gene frequencies stay the same from one generation to the next. **Hardy and Weinberg, 1908:** p² + 2pq + q² = 1.
+- **Five assumptions:** very large population · random mating · no mutation · no migration · no selection. *(Some books add: equal frequencies in both sexes, and generations that do not overlap.)*
+- **Say it this way:** each assumption shuts out one force. Large size shuts out drift; the others shut out non-random mating, mutation, gene flow and selection.
+
+**Why it matters**
+1. **A baseline:** if the numbers do not fit, some force is at work.
+2. **Counting carriers:** if 1 baby in 10,000 has a recessive disease, q² = 0.0001, so q = 0.01 and carriers (2pq) are about **1 in 50**.
+3. **Explains why recessive genes survive:** most sit hidden in healthy carriers.
+4. **Use:** counselling, forensic DNA odds, checking blood-group data.
+
+- **Be critical:** no real population meets all five. Small endogamous tribes and cousin marriage break them at once.
+- **Close:** it is useful because it is never quite true.
+
+---
+
 ## 3. Polymorphism and its types
 
 🪝 *1950s, East Africa: **Allison** mapped the sickle-cell gene and found it matched the map of malaria. A gene that kills in double dose stayed common because its carriers survived malaria.*
@@ -80,7 +98,7 @@
 | Type | What it is | Human example |
 |---|---|---|
 | **Balanced** | stable — selection holds both alleles | HbS with malaria; β-thalassaemia; G6PD; HLA |
-| **Transient** | one allele in the process of replacing another | lactase persistence; HbS declining among African Americans |
+| **Transient** | one allele in the process of replacing another | lactase persistence; HbS declining among African Americans. *Animal case: the peppered moth* |
 | **Neutral** | no effect on fitness; frequency drifts by chance | much non-coding DNA |
 
 **How balance is maintained**
@@ -97,6 +115,10 @@
 | AA | normal | vulnerable | reduced |
 | **AS** (carrier) | mostly normal | **resistant** | ==**highest**== |
 | SS | sickle-cell anaemia | — | reduced |
+
+**Draw this (2026, 2022, 2019, 30 sec):**
+
+![Sickle-cell balance](images/9.3A_1_sickle_balance.png)
 
 **Result:** selection removes both homozygotes and keeps **both alleles**, giving a stable equilibrium.
 

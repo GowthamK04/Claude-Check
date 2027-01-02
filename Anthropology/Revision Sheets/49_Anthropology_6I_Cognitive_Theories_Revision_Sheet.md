@@ -52,6 +52,23 @@
 - **Goodenough 1956** (Trukese kin terms) and **Lounsbury 1956** (Pawnee kin terms) — the first componential analyses.
 - **The Yale cohort** — Conklin, Frake and Sturtevant were graduate students together in the early 1950s.
 
+### Ready answer: emic and etic, and where they come from (2015, 10 marks) — added 29 Dec
+
+- **Open:** an *emic* account makes sense to the people; an *etic* account can be checked by any observer.
+- **From language:** **phonemics** studies the sounds that matter to speakers; **phonetics** studies all sounds. **Pike (1954)** cut off the endings and applied them to all behaviour.
+- **Example:** *pal* (moment) and *phal* (fruit) are different words in Hindi. English speakers make both *p* sounds and do not notice.
+
+| | Emic | Etic |
+|---|---|---|
+| Whose categories | The insider's | The analyst's |
+| Test | Do the people accept it? | Do other observers agree? |
+| Used by | Conklin, Goodenough | **Harris**, on the sacred cow |
+
+- **Be critical:** the "neutral" etic grid also comes from one culture, the scholar's.
+- **Close:** start emic, compare etic, then go back and ask.
+
+![A folk taxonomy](images/6I_1_folk_tree.png)
+
 ## 3. Core propositions
 
 1. Culture is a **code in the mind**; behaviour and artefacts are its products.
@@ -166,6 +183,7 @@
 - **Dravidian cross/parallel kin terms** — Dumont 1953 (terminology expresses marriage alliance); Trautmann, *Dravidian Kinship* (1981).
 - **Ethnobotany** — S. K. Jain, Botanical Survey of India.
 - **Recording traditional knowledge** — People's Biodiversity Registers under the Biological Diversity Act 2002; the Traditional Knowledge Digital Library (2001).
+- 🔁 **Will repeat in Paper 2 (the next point):**
 - **Jhum** — P. S. Ramakrishnan, *Shifting Agriculture and Sustainable Development* (1992), Meghalaya. Use with the 2022 Paper II question.
 - **Folk illness categories** — hot/cold humoral classifications matter in health communication.
 
